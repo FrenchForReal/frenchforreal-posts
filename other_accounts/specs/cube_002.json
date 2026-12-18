@@ -1,0 +1,175 @@
+{
+ "account": "cube",
+ "slides": [
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Beginner's method · Step 1"
+    },
+    {
+     "t": "title",
+     "text": "Step 1:\nthe white cross",
+     "size": 100
+    },
+    {
+     "t": "cube",
+     "U": "XWXWWWXWX",
+     "F": "XGXXGXXXX",
+     "R": "XRXXRXXXX",
+     "size": 400
+    },
+    {
+     "t": "text",
+     "text": "The first step to solving the whole cube",
+     "size": 38,
+     "color": "sub"
+    }
+   ],
+   "sticker": [
+    "🌼",
+    870,
+    700,
+    110,
+    -10
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "The goal"
+    },
+    {
+     "t": "title",
+     "text": "A white cross, but a correct one",
+     "size": 80
+    },
+    {
+     "t": "cube",
+     "U": "XWXWWWXWX",
+     "F": "XGXXGXXXX",
+     "R": "XRXXRXXXX",
+     "size": 340
+    },
+    {
+     "t": "text",
+     "text": "The 4 white edges sit around the white center, and the side color of each edge matches the center next to it.",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Move 1"
+    },
+    {
+     "t": "title",
+     "text": "Make a daisy",
+     "size": 96
+    },
+    {
+     "t": "face",
+     "cols": "XWXWYWXWX",
+     "size": 360
+    },
+    {
+     "t": "text",
+     "text": "Yellow center on top. Bring the 4 white edges around it, like petals. Only white matters here.",
+     "size": 38
+    },
+    {
+     "t": "hand",
+     "text": "seen from the top"
+    }
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Move 2"
+    },
+    {
+     "t": "title",
+     "text": "Match one petal",
+     "size": 90
+    },
+    {
+     "t": "cube",
+     "U": "XWXWYWXWX",
+     "F": "XGXXGXXXX",
+     "R": "XXXXRXXXX",
+     "size": 340
+    },
+    {
+     "t": "text",
+     "text": "Turn the top layer (U) until a petal's side color matches the center under it. Here: green over green.",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Move 3"
+    },
+    {
+     "t": "title",
+     "text": "Send it down: F2",
+     "size": 90
+    },
+    {
+     "t": "face",
+     "cols": "XGXXGXXXX",
+     "move": "F2",
+     "label": "F2",
+     "size": 320
+    },
+    {
+     "t": "text",
+     "text": "Turn the front face twice. The white edge drops to the bottom, next to the white center. Repeat for the 4 petals.",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "title",
+     "text": "Flip the cube:\nwhite cross done",
+     "size": 86
+    },
+    {
+     "t": "cube",
+     "U": "XWXWWWXWX",
+     "F": "XGXXGXXXX",
+     "R": "XRXXRXXXX",
+     "size": 300
+    },
+    {
+     "t": "cta2"
+    },
+    {
+     "t": "text",
+     "text": "Tomorrow: step 2, the white corners.",
+     "size": 40
+    },
+    {
+     "t": "hand",
+     "text": "How long did your cross take?"
+    }
+   ],
+   "sticker": [
+    "🎉",
+    850,
+    640,
+    100,
+    10
+   ]
+  }
+ ]
+}

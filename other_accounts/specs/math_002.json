@@ -1,0 +1,340 @@
+{
+ "account": "math",
+ "slides": [
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Math hack · 02"
+    },
+    {
+     "t": "title",
+     "text": "Square any number ending in 5",
+     "size": 96
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "35²",
+       null
+      ],
+      [
+       "=",
+       null
+      ],
+      [
+       "?",
+       "A"
+      ]
+     ],
+     "size": 190
+    },
+    {
+     "t": "text",
+     "text": "In your head. In 3 seconds.",
+     "size": 44,
+     "color": "sub",
+     "weight": 700
+    }
+   ],
+   "sticker": [
+    "⚡",
+    950,
+    700,
+    100,
+    12
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "The trick"
+    },
+    {
+     "t": "title",
+     "text": "Multiply. Then write 25.",
+     "size": 80
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "3",
+       "A"
+      ],
+      [
+       "×",
+       null
+      ],
+      [
+       "4",
+       "B"
+      ],
+      [
+       "=",
+       null
+      ],
+      [
+       "12",
+       "S"
+      ]
+     ],
+     "size": 140
+    },
+    {
+     "t": "text",
+     "text": "1. Take the first digit (3) and multiply it by the next number up (4).",
+     "size": 38
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "12",
+       "S"
+      ],
+      [
+       "25",
+       "C"
+      ]
+     ],
+     "size": 160
+    },
+    {
+     "t": "text",
+     "text": "2. Write 25 after it. 35² = 1225",
+     "size": 40,
+     "weight": 800
+    }
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Again"
+    },
+    {
+     "t": "title",
+     "text": "65² = ?",
+     "size": 110
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "6",
+       "A"
+      ],
+      [
+       "×",
+       null
+      ],
+      [
+       "7",
+       "B"
+      ],
+      [
+       "=",
+       null
+      ],
+      [
+       "42",
+       "S"
+      ]
+     ],
+     "size": 140
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "42",
+       "S"
+      ],
+      [
+       "25",
+       "C"
+      ]
+     ],
+     "size": 180
+    },
+    {
+     "t": "text",
+     "text": "65² = 4225",
+     "size": 56,
+     "weight": 900
+    },
+    {
+     "t": "hand",
+     "text": "that's it. really."
+    }
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Bonus"
+    },
+    {
+     "t": "title",
+     "text": "It works with bigger numbers too",
+     "size": 82
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "105²",
+       null
+      ],
+      [
+       "=",
+       null
+      ],
+      [
+       "?",
+       null
+      ]
+     ],
+     "size": 140
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "10",
+       "A"
+      ],
+      [
+       "×",
+       null
+      ],
+      [
+       "11",
+       "B"
+      ],
+      [
+       "=",
+       null
+      ],
+      [
+       "110",
+       "S"
+      ]
+     ],
+     "size": 130
+    },
+    {
+     "t": "text",
+     "text": "Take everything before the 5 (10), multiply by the next number (11), then write 25 after it.",
+     "size": 38
+    },
+    {
+     "t": "text",
+     "text": "105² = 11025",
+     "size": 56,
+     "weight": 900
+    }
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "kicker",
+     "text": "Your turn"
+    },
+    {
+     "t": "title",
+     "text": "Solve them in your head",
+     "size": 92
+    },
+    {
+     "t": "cards",
+     "lines": [
+      "45² = ?",
+      "95² = ?"
+     ],
+     "size": 76
+    },
+    {
+     "t": "hand",
+     "text": "answers on the next slide"
+    }
+   ],
+   "sticker": [
+    "⏱️",
+    900,
+    1080,
+    100,
+    10
+   ]
+  },
+  {
+   "els": [
+    {
+     "t": "title",
+     "text": "Answers",
+     "size": 90
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "45²",
+       null
+      ],
+      [
+       "→",
+       null
+      ],
+      [
+       "2025",
+       "A"
+      ]
+     ],
+     "size": 130
+    },
+    {
+     "t": "tiles",
+     "items": [
+      [
+       "95²",
+       null
+      ],
+      [
+       "→",
+       null
+      ],
+      [
+       "9025",
+       "A"
+      ]
+     ],
+     "size": 130
+    },
+    {
+     "t": "text",
+     "text": "4 × 5 = 20 → 2025  ·  9 × 10 = 90 → 9025",
+     "size": 34,
+     "color": "sub"
+    },
+    {
+     "t": "cta2"
+    },
+    {
+     "t": "text",
+     "text": "Tomorrow: multiply by 5 without multiplying",
+     "size": 36
+    },
+    {
+     "t": "hand",
+     "text": "Did you get both right?"
+    }
+   ]
+  }
+ ]
+}

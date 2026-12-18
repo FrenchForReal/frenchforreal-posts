@@ -1,0 +1,18 @@
+{
+  "account": "mathacks",
+  "checks": {"math": ["35**2 == 1225", "3*4 == 12", "85**2 == 7225", "8*9 == 72", "105**2 == 11025", "10*11 == 110", "45**2 == 2025", "95**2 == 9025", "4*5 == 20", "9*10 == 90"]},
+  "slides": [
+    {"layout": "cover", "kicker": "Math hack · 02", "title": "Square any number\nending in 5", "visual": {"type": "tiles", "rows": [[["35²", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 190}, "sub": "In your head, in 3 seconds", "sticker": "⚡"},
+    {"layout": "steps", "kicker": "The trick", "title": "Multiply. Then add 25.", "items": [
+      {"label": "1", "text": "Take the number without the 5. For 35, that's 3."},
+      {"label": "2", "text": "Multiply it by the next number: 3 × 4 = 12."},
+      {"label": "3", "text": "Write 25 at the end: 1225."}
+    ]},
+    {"layout": "explain", "kicker": "Example", "title": "35² = ?", "visual": {"type": "tiles", "rows": [[["3", "yellow"], ["×", "sub"], ["4", "blue"], ["=", "sub"], ["12", "coral"]], [["12", "coral"], ["25", "white"]]], "size": 150}, "body": "35² = 1225", "hand": "that's the whole trick"},
+    {"layout": "explain", "kicker": "Again", "title": "85² = ?", "visual": {"type": "tiles", "rows": [[["8", "yellow"], ["×", "sub"], ["9", "blue"], ["=", "sub"], ["72", "coral"]], [["72", "coral"], ["25", "white"]]], "size": 150}, "body": "85² = 7225", "hand": "no calculator needed"},
+    {"layout": "explain", "kicker": "Bigger numbers", "title": "It even works for 105²", "visual": {"type": "tiles", "rows": [[["10", "yellow"], ["×", "sub"], ["11", "blue"], ["=", "sub"], ["110", "coral"]], [["110", "coral"], ["25", "white"]]], "size": 140}, "body": "105² = 11025"},
+    {"layout": "quiz", "kicker": "Your turn", "title": "Solve them in\nyour head", "visual": {"type": "cards", "items": ["45² = ?", "95² = ?"]}, "hand": "answers on the next slide"},
+    {"layout": "answer", "kicker": "Answers", "title": "Did you get them?", "visual": {"type": "tiles", "rows": [[["45²", "none"], ["→", "sub"], ["2025", "yellow"]], [["95²", "none"], ["→", "sub"], ["9025", "yellow"]]], "size": 140}, "body": "4 × 5 = 20 and 9 × 10 = 90. Then add 25 at the end."},
+    {"layout": "cta", "title": "Try it on a friend", "body": "Tomorrow: multiply any number by 5 in one step.", "hand": "Which one did you solve fastest?", "stickers": ["🧠", "⚡"]}
+  ]
+}

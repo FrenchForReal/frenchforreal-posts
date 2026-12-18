@@ -1,0 +1,17 @@
+{
+  "account": "solvethecube",
+  "checks": {"cube": []},
+  "slides": [
+    {"layout": "cover", "kicker": "Beginner's method · Step 1", "title": "The white cross", "visual": {"type": "face", "cols": "XWXWWWXWX"}, "pill": "Step 1 of 7", "sub": "The first step everyone learns", "sticker": "🎯"},
+    {"layout": "explain", "kicker": "The goal", "title": "A plus sign that matches", "visual": {"type": "iso", "top": "XWXWWWXWX", "right": "XOXXOXXXX", "front": "XGXXGXXXX"}, "body": "4 white edges around the white center. And each edge's side color matches the center below it.", "hand": "a white plus alone is not enough"},
+    {"layout": "steps", "kicker": "The daisy trick", "title": "Start with a daisy", "items": [
+      {"label": "1", "text": "Hold the cube with the yellow center on top."},
+      {"label": "2", "text": "Bring the 4 white edges up, around the yellow center."},
+      {"label": "3", "text": "You get a daisy: a yellow heart with 4 white petals."}
+    ], "hand": "no algorithm needed, just try"},
+    {"layout": "explain", "kicker": "Then", "title": "Send each petal down", "visual": {"type": "alg", "moves": "U F2"}, "body": "Turn the top (U) until a petal's side color matches the center below it. Then turn that face twice (F2). The white edge lands on the bottom.", "hand": "repeat for the 4 petals"},
+    {"layout": "quiz", "kicker": "Quick check", "title": "Is this cross done?", "visual": {"type": "iso", "top": "XWXWWWXWX", "right": "XRXXOXXXX", "front": "XGXXGXXXX"}, "hand": "answer on the next slide"},
+    {"layout": "answer", "kicker": "Answer", "title": "Not yet!", "visual": {"type": "iso", "top": "XWXWWWXWX", "right": "XRXXOXXXX", "front": "XGXXGXXXX"}, "body": "The right edge shows red, but its center is orange. Take it out and put it back the matching way."},
+    {"layout": "cta", "title": "Step 1 done", "body": "Tomorrow: step 2, the white corners.", "hand": "How long did your cross take?", "stickers": ["🧩", "⏱️"]}
+  ]
+}

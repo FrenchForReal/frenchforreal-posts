@@ -1,6 +1,6 @@
 """Carousel renderer for solvethecube.daily and mathacks.daily — two themes (navy / light)."""
 import sys, os, math
-sys.path.insert(0, "/home/claude/frenchforreal-posts/engine")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "engine"))
 from render import font, wrap, emoji_img, outlined, shadowed, place
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -8,7 +8,7 @@ W, H = 1080, 1350
 NAVY = (27, 42, 74); NAVY2 = (38, 56, 95); CREAM = (246, 240, 228); INK = (24, 28, 40)
 CORAL = (240, 110, 110); YELLOW = (244, 196, 80); BLUE = (90, 170, 240); MUTED = (150, 160, 180)
 CUBE = {"W": (250, 250, 250), "Y": (255, 213, 0), "R": (220, 40, 50), "O": (255, 128, 0),
-        "B": (0, 82, 186), "G": (0, 155, 72), "X": (70, 78, 96)}
+        "B": (0, 82, 186), "G": (0, 155, 72), "X": (172, 178, 190)}
 GAP = (14, 16, 22)
 
 THEMES = {

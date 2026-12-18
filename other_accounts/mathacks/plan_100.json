@@ -1,0 +1,602 @@
+[
+ {
+  "day": 1,
+  "category": "Multiplication",
+  "topic": "Multiply any 2-digit number by 11 in 2 seconds",
+  "status": "published"
+ },
+ {
+  "day": 2,
+  "category": "Squares",
+  "topic": "Square any number ending in 5",
+  "status": "scheduled"
+ },
+ {
+  "day": 3,
+  "category": "Multiplication",
+  "topic": "Multiply any number by 5 in one step (halve, then x10)",
+  "status": "todo"
+ },
+ {
+  "day": 4,
+  "category": "Multiplication",
+  "topic": "The x9 trick on your fingers",
+  "status": "todo"
+ },
+ {
+  "day": 5,
+  "category": "Multiplication",
+  "topic": "Multiply by 9 for any number (x10 minus the number)",
+  "status": "todo"
+ },
+ {
+  "day": 6,
+  "category": "Division",
+  "topic": "Divide by 5 in one step (double, then /10)",
+  "status": "todo"
+ },
+ {
+  "day": 7,
+  "category": "Percentages",
+  "topic": "Any tip in seconds: 10%, then halves",
+  "status": "todo"
+ },
+ {
+  "day": 8,
+  "category": "Percentages",
+  "topic": "x% of y = y% of x (8% of 50 = 50% of 8)",
+  "status": "todo"
+ },
+ {
+  "day": 9,
+  "category": "Addition",
+  "topic": "Add from left to right",
+  "status": "todo"
+ },
+ {
+  "day": 10,
+  "category": "Subtraction",
+  "topic": "Subtract by rounding first",
+  "status": "todo"
+ },
+ {
+  "day": 11,
+  "category": "Multiplication",
+  "topic": "x4 = double, then double again",
+  "status": "todo"
+ },
+ {
+  "day": 12,
+  "category": "Multiplication",
+  "topic": "x25 = /4 then x100",
+  "status": "todo"
+ },
+ {
+  "day": 13,
+  "category": "Multiplication",
+  "topic": "x12 = x10 + x2",
+  "status": "todo"
+ },
+ {
+  "day": 14,
+  "category": "Multiplication",
+  "topic": "x15 = x10 + half of it",
+  "status": "todo"
+ },
+ {
+  "day": 15,
+  "category": "Divisibility",
+  "topic": "Divisible by 3? Add the digits",
+  "status": "todo"
+ },
+ {
+  "day": 16,
+  "category": "Divisibility",
+  "topic": "Divisible by 9? Add the digits",
+  "status": "todo"
+ },
+ {
+  "day": 17,
+  "category": "Divisibility",
+  "topic": "Divisible by 4? Look at the last two digits",
+  "status": "todo"
+ },
+ {
+  "day": 18,
+  "category": "Divisibility",
+  "topic": "Divisible by 11? Alternate + and -",
+  "status": "todo"
+ },
+ {
+  "day": 19,
+  "category": "Quiz",
+  "topic": "Quiz: x11 and squares ending in 5",
+  "status": "todo"
+ },
+ {
+  "day": 20,
+  "category": "Visual proof",
+  "topic": "1 + 3 + 5 + ... = n squared",
+  "status": "todo"
+ },
+ {
+  "day": 21,
+  "category": "Visual proof",
+  "topic": "1 + 2 + ... + n = n(n+1)/2",
+  "status": "todo"
+ },
+ {
+  "day": 22,
+  "category": "Story",
+  "topic": "The famous story of young Gauss adding 1 to 100 (5050)",
+  "status": "todo"
+ },
+ {
+  "day": 23,
+  "category": "Squares",
+  "topic": "Squares near 50: 47 squared in your head",
+  "status": "todo"
+ },
+ {
+  "day": 24,
+  "category": "Squares",
+  "topic": "Squares near 100: 97 squared = 9409",
+  "status": "todo"
+ },
+ {
+  "day": 25,
+  "category": "Multiplication",
+  "topic": "Multiply two numbers near 100 (97 x 96)",
+  "status": "todo"
+ },
+ {
+  "day": 26,
+  "category": "Multiplication",
+  "topic": "Difference of squares: 47 x 53 = 50 squared - 3 squared",
+  "status": "todo"
+ },
+ {
+  "day": 27,
+  "category": "Multiplication",
+  "topic": "x99 and x101",
+  "status": "todo"
+ },
+ {
+  "day": 28,
+  "category": "Multiplication",
+  "topic": "Doubling and halving: 16 x 25",
+  "status": "todo"
+ },
+ {
+  "day": 29,
+  "category": "Checking",
+  "topic": "Check any multiplication by casting out nines",
+  "status": "todo"
+ },
+ {
+  "day": 30,
+  "category": "Fractions",
+  "topic": "1/7 = 0.142857142857... the cycle",
+  "status": "todo"
+ },
+ {
+  "day": 31,
+  "category": "Number magic",
+  "topic": "The 1089 trick",
+  "status": "todo"
+ },
+ {
+  "day": 32,
+  "category": "Number magic",
+  "topic": "Kaprekar's constant 6174",
+  "status": "todo"
+ },
+ {
+  "day": 33,
+  "category": "Percentages",
+  "topic": "+10% then -10% does not bring you back",
+  "status": "todo"
+ },
+ {
+  "day": 34,
+  "category": "Money basics",
+  "topic": "The rule of 72: how long to double",
+  "status": "todo"
+ },
+ {
+  "day": 35,
+  "category": "Conversions",
+  "topic": "Celsius to Fahrenheit in your head",
+  "status": "todo"
+ },
+ {
+  "day": 36,
+  "category": "Conversions",
+  "topic": "Kilometres to miles with Fibonacci numbers",
+  "status": "todo"
+ },
+ {
+  "day": 37,
+  "category": "Percentages",
+  "topic": "A 20% tip in one step",
+  "status": "todo"
+ },
+ {
+  "day": 38,
+  "category": "Percentages",
+  "topic": "30% off then 20% off is not 50% off",
+  "status": "todo"
+ },
+ {
+  "day": 39,
+  "category": "Paradox",
+  "topic": "The average speed trap (60 and 40 is not 50)",
+  "status": "todo"
+ },
+ {
+  "day": 40,
+  "category": "Probability",
+  "topic": "The birthday paradox: 23 people",
+  "status": "todo"
+ },
+ {
+  "day": 41,
+  "category": "Probability",
+  "topic": "The Monty Hall problem",
+  "status": "todo"
+ },
+ {
+  "day": 42,
+  "category": "Squares",
+  "topic": "Squares ending in 1 (41 squared)",
+  "status": "todo"
+ },
+ {
+  "day": 43,
+  "category": "Multiplication",
+  "topic": "Multiply numbers from 11 to 19 in your head",
+  "status": "todo"
+ },
+ {
+  "day": 44,
+  "category": "Multiplication",
+  "topic": "x11 for 3-digit numbers",
+  "status": "todo"
+ },
+ {
+  "day": 45,
+  "category": "Roots",
+  "topic": "Estimate a square root in seconds",
+  "status": "todo"
+ },
+ {
+  "day": 46,
+  "category": "Primes",
+  "topic": "Is it prime? 3 quick checks",
+  "status": "todo"
+ },
+ {
+  "day": 47,
+  "category": "Quiz",
+  "topic": "Week recap quiz",
+  "status": "todo"
+ },
+ {
+  "day": 48,
+  "category": "Visual proof",
+  "topic": "Why negative x negative = positive",
+  "status": "todo"
+ },
+ {
+  "day": 49,
+  "category": "Visual proof",
+  "topic": "The area model for multiplication",
+  "status": "todo"
+ },
+ {
+  "day": 50,
+  "category": "Milestone",
+  "topic": "Day 50: the 10 best tricks on one page",
+  "status": "todo"
+ },
+ {
+  "day": 51,
+  "category": "Division",
+  "topic": "n/9 = 0.nnn...",
+  "status": "todo"
+ },
+ {
+  "day": 52,
+  "category": "Fractions",
+  "topic": "Multiples of 1/11: 0.0909...",
+  "status": "todo"
+ },
+ {
+  "day": 53,
+  "category": "Powers",
+  "topic": "Powers of 2 up to 1024",
+  "status": "todo"
+ },
+ {
+  "day": 54,
+  "category": "Powers",
+  "topic": "2^10 is about 1000",
+  "status": "todo"
+ },
+ {
+  "day": 55,
+  "category": "Geometry",
+  "topic": "Pythagorean triples: 3-4-5 and friends",
+  "status": "todo"
+ },
+ {
+  "day": 56,
+  "category": "Puzzles",
+  "topic": "The clock angle problem",
+  "status": "todo"
+ },
+ {
+  "day": 57,
+  "category": "Calendar",
+  "topic": "Why your birthday moves one weekday each year",
+  "status": "todo"
+ },
+ {
+  "day": 58,
+  "category": "Calendar",
+  "topic": "The real leap year rule (100 and 400)",
+  "status": "todo"
+ },
+ {
+  "day": 59,
+  "category": "Infinity",
+  "topic": "0.999... = 1",
+  "status": "todo"
+ },
+ {
+  "day": 60,
+  "category": "Rules",
+  "topic": "Why you can't divide by 0",
+  "status": "todo"
+ },
+ {
+  "day": 61,
+  "category": "Visual proof",
+  "topic": "Angles of a triangle add up to 180 degrees",
+  "status": "todo"
+ },
+ {
+  "day": 62,
+  "category": "Visual proof",
+  "topic": "Area of a circle by unrolling it",
+  "status": "todo"
+ },
+ {
+  "day": 63,
+  "category": "Pi",
+  "topic": "22/7 and other approximations of pi",
+  "status": "todo"
+ },
+ {
+  "day": 64,
+  "category": "Fibonacci",
+  "topic": "Fibonacci and the golden ratio",
+  "status": "todo"
+ },
+ {
+  "day": 65,
+  "category": "Counting",
+  "topic": "The handshake problem: n(n-1)/2",
+  "status": "todo"
+ },
+ {
+  "day": 66,
+  "category": "Counting",
+  "topic": "How many squares on a chessboard? (204)",
+  "status": "todo"
+ },
+ {
+  "day": 67,
+  "category": "Powers",
+  "topic": "Rice on a chessboard: 2^64 - 1 grains",
+  "status": "todo"
+ },
+ {
+  "day": 68,
+  "category": "Powers",
+  "topic": "Fold a paper 42 times and reach the Moon",
+  "status": "todo"
+ },
+ {
+  "day": 69,
+  "category": "Estimation",
+  "topic": "Fermi estimation: how many piano tuners?",
+  "status": "todo"
+ },
+ {
+  "day": 70,
+  "category": "Subtraction",
+  "topic": "Subtract from 1000: all from 9, the last from 10",
+  "status": "todo"
+ },
+ {
+  "day": 71,
+  "category": "Multiplication",
+  "topic": "x75 = 3/4 x 100",
+  "status": "todo"
+ },
+ {
+  "day": 72,
+  "category": "Division",
+  "topic": "/25 = x4 then /100",
+  "status": "todo"
+ },
+ {
+  "day": 73,
+  "category": "Squares",
+  "topic": "Square any 2-digit number with (a+b) squared",
+  "status": "todo"
+ },
+ {
+  "day": 74,
+  "category": "Multiplication",
+  "topic": "Same tens, units add to 10: 43 x 47 = 2021",
+  "status": "todo"
+ },
+ {
+  "day": 75,
+  "category": "Multiplication",
+  "topic": "Same units, tens add to 10: 37 x 77",
+  "status": "todo"
+ },
+ {
+  "day": 76,
+  "category": "Multiplication",
+  "topic": "x5 for even numbers by halving",
+  "status": "todo"
+ },
+ {
+  "day": 77,
+  "category": "Percentages",
+  "topic": "35% = 25% + 10%",
+  "status": "todo"
+ },
+ {
+  "day": 78,
+  "category": "Fractions",
+  "topic": "Fraction to percent cheat sheet",
+  "status": "todo"
+ },
+ {
+  "day": 79,
+  "category": "Fractions",
+  "topic": "Compare two fractions by cross multiplying",
+  "status": "todo"
+ },
+ {
+  "day": 80,
+  "category": "Fractions",
+  "topic": "Add two fractions fast",
+  "status": "todo"
+ },
+ {
+  "day": 81,
+  "category": "Divisibility",
+  "topic": "Divisible by 7: double the last digit and subtract",
+  "status": "todo"
+ },
+ {
+  "day": 82,
+  "category": "Divisibility",
+  "topic": "Divisible by 6 and by 8",
+  "status": "todo"
+ },
+ {
+  "day": 83,
+  "category": "Parity",
+  "topic": "Odd + odd = even, visually",
+  "status": "todo"
+ },
+ {
+  "day": 84,
+  "category": "Puzzles",
+  "topic": "Digit sum puzzles",
+  "status": "todo"
+ },
+ {
+  "day": 85,
+  "category": "Puzzles",
+  "topic": "The 3x3 magic square (every line = 15)",
+  "status": "todo"
+ },
+ {
+  "day": 86,
+  "category": "Number magic",
+  "topic": "142857 x 2, 3, 4, 5, 6: the same digits rotate",
+  "status": "todo"
+ },
+ {
+  "day": 87,
+  "category": "Number magic",
+  "topic": "37 x 3 = 111, 37 x 6 = 222...",
+  "status": "todo"
+ },
+ {
+  "day": 88,
+  "category": "Number magic",
+  "topic": "12345679 x 9 = 111111111",
+  "status": "todo"
+ },
+ {
+  "day": 89,
+  "category": "Number magic",
+  "topic": "111111111 squared = 12345678987654321",
+  "status": "todo"
+ },
+ {
+  "day": 90,
+  "category": "Quiz",
+  "topic": "The hardest mix quiz",
+  "status": "todo"
+ },
+ {
+  "day": 91,
+  "category": "Challenge",
+  "topic": "10-second challenge",
+  "status": "todo"
+ },
+ {
+  "day": 92,
+  "category": "Logic",
+  "topic": "Find the fake coin among 9 in 2 weighings",
+  "status": "todo"
+ },
+ {
+  "day": 93,
+  "category": "Probability",
+  "topic": "Coin flip streaks are more common than you think",
+  "status": "todo"
+ },
+ {
+  "day": 94,
+  "category": "Probability",
+  "topic": "Why 7 is the most common sum of two dice",
+  "status": "todo"
+ },
+ {
+  "day": 95,
+  "category": "Puzzles",
+  "topic": "An ages puzzle",
+  "status": "todo"
+ },
+ {
+  "day": 96,
+  "category": "Visual",
+  "topic": "Negative numbers on the number line",
+  "status": "todo"
+ },
+ {
+  "day": 97,
+  "category": "Multiplication",
+  "topic": "Multiply by 1.5 in your head",
+  "status": "todo"
+ },
+ {
+  "day": 98,
+  "category": "Percentages",
+  "topic": "Find the original price after a discount",
+  "status": "todo"
+ },
+ {
+  "day": 99,
+  "category": "Recap",
+  "topic": "The top 10 tricks of these 100 days",
+  "status": "todo"
+ },
+ {
+  "day": 100,
+  "category": "Milestone",
+  "topic": "Day 100: thank you and a final challenge",
+  "status": "todo"
+ }
+]
