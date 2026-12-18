@@ -1,0 +1,21 @@
+{
+  "handle": "frenchforreal.daily",
+  "slides": [
+    {"type": "cover", "kicker": "REAL FRENCH #2", "emoji": "🔁",
+     "title": "The word French people say 50× a day",
+     "sub": "You'll hear it in every single conversation. Here's how to use it like a local.",
+     "sticker": "listen for it!"},
+    {"type": "textbook", "kicker": "TEXTBOOK FRENCH", "big": "Par conséquent", "meaning": "= therefore / consequently",
+     "stamp": "TOO FORMAL",
+     "body": ["Perfect in an essay.", "Out loud with friends? Nobody says it."]},
+    {"type": "real", "kicker": "WHAT FRENCH PEOPLE SAY", "big": "Du coup", "phon": "sounds like “dew koo”", "emoji": "✅",
+     "body": ["It means “so” or “as a result”.", "Works at the start or in the middle of a sentence."]},
+    {"type": "example", "kicker": "IN REAL LIFE", "title": "Hear it in context",
+     "lines": [["Il pleut des cordes.", "It's pouring."], ["Du coup, on reste à la maison ?", "So… are we staying in?"]],
+     "note": "Starting a sentence with it = “So…”"},
+    {"type": "bonus", "kicker": "BONUS", "big": "Du coup ?", "phon": "the question version", "sms": "du coup ?", "sms_emoji": "🤔",
+     "body": ["Alone, it means “so… what now?”", "Fun fact: French people joke that they overuse it."]},
+    {"type": "cta", "title": "Now you sound French.",
+     "question": "What French word do you hear all the time?", "q_emoji": "👇"}
+  ]
+}
