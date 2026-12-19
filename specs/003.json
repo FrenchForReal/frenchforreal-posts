@@ -1,0 +1,21 @@
+{
+  "handle": "frenchforreal.daily",
+  "slides": [
+    {"type": "cover", "kicker": "REAL FRENCH #3", "emoji": "💼",
+     "title": "Nobody says “travailler” at the bar",
+     "sub": "When French people talk about work with friends, this is the word you’ll hear.",
+     "sticker": "so casual!"},
+    {"type": "textbook", "kicker": "TEXTBOOK FRENCH", "big": "Travailler", "meaning": "= to work",
+     "stamp": "TEXTBOOK",
+     "body": ["Correct and used everywhere.", "But chatting over a drink, people often pick something shorter."]},
+    {"type": "real", "kicker": "WHAT FRENCH PEOPLE SAY", "big": "Bosser", "phon": "sounds like “boss-ay”", "emoji": "✅",
+     "body": ["Casual for “to work”, used by all ages.", "A regular -er verb: je bosse, tu bosses, on bosse."]},
+    {"type": "example", "kicker": "IN REAL LIFE", "title": "Hear it in context",
+     "lines": [["Tu fais quoi ce week-end ?", "What are you up to this weekend?"], ["Pas grand-chose, je bosse samedi matin.", "Not much, I’m working Saturday morning."]],
+     "note": "Students use it for studying too!"},
+    {"type": "bonus", "kicker": "BONUS", "big": "Le boulot", "phon": "= work / the job", "sms": "trop de boulot", "sms_emoji": "😩",
+     "body": ["The casual noun for “le travail”.", "Fine with friends and colleagues, not in a job interview."]},
+    {"type": "cta", "title": "Now you sound French.",
+     "question": "What’s your boulot? Tell us in French!", "q_emoji": "👇"}
+  ]
+}
