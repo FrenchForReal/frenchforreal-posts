@@ -134,7 +134,12 @@ def draw_visual(c, v, cy, box_h=430):
             im = iso_cube(int(box_h * 0.95), v["top"], v["right"], v["front"])
         else:
             cube = state(v.get("setup", ""), v.get("alg"))
-            im = iso_cube(int(box_h * 0.95), face_str(cube, "U"), face_str(cube, "R"), face_str(cube, "F"))
+            # iso_cube draws index 3j+i at (i along the U-R edge, j along the U-F edge) from the UFR vertex
+            # for the top, and from the UFR vertex going left for the front: remap the real faces to that.
+            U, R, F = face_str(cube, "U"), face_str(cube, "R"), face_str(cube, "F")
+            top = "".join(U[8 - 3 * i - j] for j in range(3) for i in range(3))
+            front = "".join(F[3 * j + 2 - i] for j in range(3) for i in range(3))
+            im = iso_cube(int(box_h * 0.95), top, R, front)
         place(c, shadowed(im, (10, 14), 14, 90), W // 2, cy)
     elif typ == "face":
         cube = state(v.get("setup", ""), v.get("alg"))

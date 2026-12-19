@@ -1,0 +1,291 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "48*5 == 240",
+   "48/2 == 24",
+   "24*10 == 240",
+   "10/2 == 5",
+   "37*5 == 185",
+   "37/2 == 18.5",
+   "18.5*10 == 185",
+   "846*5 == 4230",
+   "846/2 == 423",
+   "423*10 == 4230",
+   "64*5 == 320",
+   "64/2 == 32",
+   "32*10 == 320",
+   "53*5 == 265",
+   "53/2 == 26.5",
+   "26.5*10 == 265",
+   "64/2 == 32",
+   "53/2 == 26.5"
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Math hack · 03",
+   "title": "Multiply by 5\nin one step",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "48",
+       "none"
+      ],
+      [
+       "×",
+       "sub"
+      ],
+      [
+       "5",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "?",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 170
+   },
+   "sub": "Halve it, then add a zero",
+   "sticker": "✋"
+  },
+  {
+   "layout": "steps",
+   "kicker": "The trick",
+   "title": "Halve. Then × 10.",
+   "items": [
+    {
+     "label": "1",
+     "text": "Cut the number in half. For 48, that's 24."
+    },
+    {
+     "label": "2",
+     "text": "Multiply by 10: add a 0 at the end. 240."
+    },
+    {
+     "label": "?",
+     "text": "Why it works: × 5 is the same as × 10 ÷ 2."
+    }
+   ]
+  },
+  {
+   "layout": "explain",
+   "kicker": "Example",
+   "title": "48 × 5 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "48",
+       "yellow"
+      ],
+      [
+       "÷",
+       "sub"
+      ],
+      [
+       "2",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "24",
+       "coral"
+      ]
+     ],
+     [
+      [
+       "24",
+       "coral"
+      ],
+      [
+       "0",
+       "white"
+      ]
+     ]
+    ],
+    "size": 150
+   },
+   "body": "48 × 5 = 240",
+   "hand": "half of 48, then a zero"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Odd number?",
+   "title": "37 × 5 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "37",
+       "yellow"
+      ],
+      [
+       "÷",
+       "sub"
+      ],
+      [
+       "2",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "18.5",
+       "coral"
+      ]
+     ],
+     [
+      [
+       "18.5",
+       "coral"
+      ],
+      [
+       "×",
+       "sub"
+      ],
+      [
+       "10",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "185",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 130
+   },
+   "body": "Half of 37 is 18.5. Times 10, the decimal point moves one step right: 185.",
+   "hand": "no remainder to worry about"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Bigger numbers",
+   "title": "846 × 5 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "846",
+       "yellow"
+      ],
+      [
+       "÷",
+       "sub"
+      ],
+      [
+       "2",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "423",
+       "coral"
+      ]
+     ],
+     [
+      [
+       "423",
+       "coral"
+      ],
+      [
+       "0",
+       "white"
+      ]
+     ]
+    ],
+    "size": 140
+   },
+   "body": "846 × 5 = 4230",
+   "hand": "works for any size"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Solve them in\nyour head",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "64 × 5 = ?",
+     "53 × 5 = ?"
+    ]
+   },
+   "hand": "answers on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answers",
+   "title": "Did you get them?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "64 × 5",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "320",
+       "yellow"
+      ]
+     ],
+     [
+      [
+       "53 × 5",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "265",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 140
+   },
+   "body": "64 ÷ 2 = 32, so 320.\n53 ÷ 2 = 26.5, so 265."
+  },
+  {
+   "layout": "cta",
+   "title": "Halve it, add a zero",
+   "body": "Tomorrow: the × 9 trick on your fingers.",
+   "hand": "Which one did you solve fastest?",
+   "stickers": [
+    "🧠",
+    "⚡"
+   ]
+  }
+ ]
+}

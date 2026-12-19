@@ -1,0 +1,133 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {
+    "setup": "U R U' R'",
+    "alg": "R U R' U'",
+    "expect": "solved"
+   },
+   {
+    "setup": "U R U' R' U R U' R' U R U' R'",
+    "alg": "R U R' U' R U R' U' R U R' U'",
+    "expect": "solved"
+   },
+   {
+    "setup": "U R U' R' U R U' R' U R U' R' U R U' R' U R U' R'",
+    "alg": "R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'",
+    "expect": "solved"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Beginner's method · Step 2",
+   "title": "The white corners",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U'"
+   },
+   "pill": "Step 2 of 7",
+   "sub": "One move does all 4 corners",
+   "sticker": "🧩"
+  },
+  {
+   "layout": "steps",
+   "kicker": "Get ready",
+   "title": "Set up the corner",
+   "items": [
+    {
+     "label": "1",
+     "text": "Hold the cube with the white cross on the bottom."
+    },
+    {
+     "label": "2",
+     "text": "Find a white corner in the top layer."
+    },
+    {
+     "label": "3",
+     "text": "Turn the top (U) until it sits right above its spot, between its 2 colors."
+    },
+    {
+     "label": "4",
+     "text": "Hold the cube so that spot is at the front-right."
+    }
+   ],
+   "hand": "the corner goes down, front-right"
+  },
+  {
+   "layout": "explain",
+   "kicker": "The only move you need",
+   "title": "R U R' U'",
+   "visual": {
+    "type": "alg",
+    "moves": "R U R' U'"
+   },
+   "body": "Repeat it until the white corner drops into its spot, white facing down. It takes 1, 3 or 5 times.",
+   "hand": "the move from day 1!"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Case 1",
+   "title": "White facing right",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U'"
+   },
+   "body": "Do R U R' U' just 1 time.",
+   "hand": "the fastest case"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Case 2",
+   "title": "White on top",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U' R U R' U' R U R' U'"
+   },
+   "body": "Do R U R' U' 3 times in a row.",
+   "hand": "count out loud"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "White facing front.\nHow many times?",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'"
+   },
+   "hand": "answer on the next slide"
+  },
+  {
+   "layout": "steps",
+   "kicker": "Answer: 5 times",
+   "title": "Your cheat sheet",
+   "items": [
+    {
+     "label": "1",
+     "text": "White facing right: 1 time."
+    },
+    {
+     "label": "3",
+     "text": "White on top: 3 times."
+    },
+    {
+     "label": "5",
+     "text": "White facing front: 5 times."
+    }
+   ],
+   "hand": "stuck at the bottom? do it once to pop it up"
+  },
+  {
+   "layout": "cta",
+   "title": "Step 2 done",
+   "body": "Tomorrow: step 3, the middle layer (edge goes right).",
+   "hand": "Which case do you get most?",
+   "stickers": [
+    "🧊",
+    "🔥"
+   ]
+  }
+ ]
+}
