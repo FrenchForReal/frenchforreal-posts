@@ -1,0 +1,289 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "9*4 == 36",
+   "4-1 == 3",
+   "10-4 == 6",
+   "9*7 == 63",
+   "7-1 == 6",
+   "10-7 == 3",
+   "3+6 == 9",
+   "6+3 == 9",
+   "9*3 == 27",
+   "3-1 == 2",
+   "10-3 == 7",
+   "2+7 == 9",
+   "9*8 == 72",
+   "8-1 == 7",
+   "10-8 == 2",
+   "7+2 == 9",
+   "[9*n for n in [1,2,3,4,5,6,7,8,9,10]] == [10*(n-1) + (10-n) for n in [1,2,3,4,5,6,7,8,9,10]]",
+   "[(9*n)//10 + (9*n)%10 for n in [1,2,3,4,5,6,7,8,9,10]] == [9,9,9,9,9,9,9,9,9,9]"
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Math hack · 04",
+   "title": "The × 9 trick\non your fingers",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "9",
+       "none"
+      ],
+      [
+       "×",
+       "sub"
+      ],
+      [
+       "7",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "?",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 170
+   },
+   "sub": "Your hands already know the answer",
+   "sticker": "🖐️"
+  },
+  {
+   "layout": "steps",
+   "kicker": "The trick",
+   "title": "Fold one finger",
+   "items": [
+    {
+     "label": "1",
+     "text": "Hold up all 10 fingers, palms facing you."
+    },
+    {
+     "label": "2",
+     "text": "For 9 × 4, fold down finger number 4, counting from the left."
+    },
+    {
+     "label": "3",
+     "text": "Fingers on the left = tens. Fingers on the right = ones."
+    }
+   ],
+   "hand": "works from 9 × 1 to 9 × 10"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Example",
+   "title": "9 × 4 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "1",
+       "yellow"
+      ],
+      [
+       "2",
+       "yellow"
+      ],
+      [
+       "3",
+       "yellow"
+      ],
+      [
+       "4",
+       "white"
+      ],
+      [
+       "5",
+       "blue"
+      ],
+      [
+       "6",
+       "blue"
+      ],
+      [
+       "7",
+       "blue"
+      ],
+      [
+       "8",
+       "blue"
+      ],
+      [
+       "9",
+       "blue"
+      ],
+      [
+       "10",
+       "blue"
+      ]
+     ],
+     [
+      [
+       "3",
+       "yellow"
+      ],
+      [
+       "6",
+       "blue"
+      ]
+     ]
+    ],
+    "size": 72
+   },
+   "body": "Fold finger 4. 3 fingers on the left, 6 on the right. So 9 × 4 = 36.",
+   "hand": "3 tens, 6 ones"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Again",
+   "title": "9 × 7 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "1",
+       "yellow"
+      ],
+      [
+       "2",
+       "yellow"
+      ],
+      [
+       "3",
+       "yellow"
+      ],
+      [
+       "4",
+       "yellow"
+      ],
+      [
+       "5",
+       "yellow"
+      ],
+      [
+       "6",
+       "yellow"
+      ],
+      [
+       "7",
+       "white"
+      ],
+      [
+       "8",
+       "blue"
+      ],
+      [
+       "9",
+       "blue"
+      ],
+      [
+       "10",
+       "blue"
+      ]
+     ],
+     [
+      [
+       "6",
+       "yellow"
+      ],
+      [
+       "3",
+       "blue"
+      ]
+     ]
+    ],
+    "size": 72
+   },
+   "body": "Fold finger 7. 6 on the left, 3 on the right. That makes 63.",
+   "hand": "no times table needed"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Bonus check",
+   "title": "The digits add to 9",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "36 → 3 + 6 = 9",
+     "63 → 6 + 3 = 9"
+    ]
+   },
+   "body": "In every answer from 9 × 1 to 9 × 10, the two digits add up to 9. Use it to check yourself.",
+   "hand": "9 fingers stay up, so the digits add to 9"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Use your fingers",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "9 × 3 = ?",
+     "9 × 8 = ?"
+    ]
+   },
+   "hand": "answers on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answers",
+   "title": "Did you get them?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "9 × 3",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "27",
+       "yellow"
+      ]
+     ],
+     [
+      [
+       "9 × 8",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "72",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 140
+   },
+   "body": "Finger 3: 2 left, 7 right.\nFinger 8: 7 left, 2 right."
+  },
+  {
+   "layout": "cta",
+   "title": "Your hands are a calculator",
+   "body": "Tomorrow: × 9 for any number (× 10, minus the number).",
+   "hand": "Show this to a kid you know",
+   "stickers": [
+    "🧠",
+    "⚡"
+   ]
+  }
+ ]
+}
