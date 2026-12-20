@@ -1,0 +1,70 @@
+{
+ "handle": "frenchforreal.daily",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "REAL FRENCH #4",
+   "emoji": "📱",
+   "title": "How French people text “I don’t know”",
+   "sub": "Nobody types “Je ne sais pas” in a group chat. Here’s what you’ll see.",
+   "sticker": "text like a local!"
+  },
+  {
+   "type": "textbook",
+   "kicker": "TEXTBOOK FRENCH",
+   "big": "Je ne sais pas",
+   "meaning": "= I don’t know",
+   "stamp": "TOO LONG",
+   "body": [
+    "Perfect grammar, and fine in an email.",
+    "In a quick text to a friend? Way too stiff."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WHAT FRENCH PEOPLE TYPE",
+   "big": "jsp",
+   "phon": "short for “je sais pas”",
+   "emoji": "✅",
+   "body": [
+    "The French “idk”, everywhere in texts and DMs.",
+    "Mostly used by people under 45. You type it, you don’t say it."
+   ]
+  },
+  {
+   "type": "example",
+   "kicker": "IN REAL LIFE",
+   "title": "Seen in a group chat",
+   "lines": [
+    [
+     "T’es dispo samedi ?",
+     "You free on Saturday?"
+    ],
+    [
+     "jsp, je te dis demain",
+     "idk, I’ll let you know tomorrow"
+    ]
+   ],
+   "note": "All lowercase, no full stop: totally normal."
+  },
+  {
+   "type": "bonus",
+   "kicker": "BONUS",
+   "big": "Chais pas",
+   "phon": "= how it sounds out loud",
+   "sms": "jsp mdr",
+   "sms_emoji": "🤷",
+   "body": [
+    "Say “chais pas” (post #1), type “jsp”.",
+    "And “mdr” = lol (“mort de rire”)."
+   ],
+   "emoji": "💬"
+  },
+  {
+   "type": "cta",
+   "title": "Now you text like a French person.",
+   "question": "Which French text abbreviation do you know?",
+   "q_emoji": "👇"
+  }
+ ]
+}
