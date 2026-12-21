@@ -1,0 +1,127 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {
+    "setup": "F U F' U' L' U' L U",
+    "alg": "U' L' U L U F U' F'",
+    "expect": "solved"
+   },
+   {
+    "setup": "F' U' F U R U R' U'",
+    "alg": "U R U' R' U' F' U F",
+    "expect": "solved"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Beginner's method · Step 3",
+   "title": "The middle layer,\npart 2",
+   "visual": {
+    "type": "iso",
+    "alg": "U' L' U L U F U' F'"
+   },
+   "pill": "Step 3 of 7",
+   "sub": "When the edge goes left",
+   "sticker": "🧩"
+  },
+  {
+   "layout": "steps",
+   "kicker": "Get ready",
+   "title": "Same start as yesterday",
+   "items": [
+    {
+     "label": "1",
+     "text": "Keep the white side on the bottom."
+    },
+    {
+     "label": "2",
+     "text": "Find a top edge with no yellow on it."
+    },
+    {
+     "label": "3",
+     "text": "Turn the top (U) until its front color matches the front center."
+    },
+    {
+     "label": "4",
+     "text": "Its top color matches the left center? It goes left."
+    }
+   ],
+   "hand": "look at the top sticker"
+  },
+  {
+   "layout": "explain",
+   "kicker": "The move",
+   "title": "Edge goes left",
+   "visual": {
+    "type": "alg",
+    "moves": "U' L' U L U F U' F'"
+   },
+   "body": "8 moves. The edge drops into the front-left slot. Your white layer stays solved.",
+   "hand": "the mirror of yesterday"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Example",
+   "title": "Green front, red top",
+   "visual": {
+    "type": "iso",
+    "alg": "U' L' U L U F U' F'"
+   },
+   "body": "Green matches the front. Red matches the left center. So do U' L' U L U F U' F'.",
+   "hand": "yesterday's quiz, solved"
+  },
+  {
+   "layout": "steps",
+   "kicker": "Memory trick",
+   "title": "Two halves again",
+   "items": [
+    {
+     "label": "1",
+     "text": "U' L' U L: the corner moves out of the way."
+    },
+    {
+     "label": "2",
+     "text": "U F U' F': edge and corner go back in together."
+    },
+    {
+     "label": "!",
+     "text": "Mirror rule: R becomes L, and every turn flips direction."
+    }
+   ]
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Orange on top.\nWhich move?",
+   "visual": {
+    "type": "iso",
+    "alg": "U R U' R' U' F' U F"
+   },
+   "hand": "answer on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answer: right",
+   "title": "U R U' R' U' F' U F",
+   "visual": {
+    "type": "iso",
+    "alg": "U R U' R' U' F' U F"
+   },
+   "body": "Orange is the right center. So the edge goes right: use yesterday's move.",
+   "hand": "now you have both"
+  },
+  {
+   "layout": "cta",
+   "title": "Step 3 complete",
+   "body": "Tomorrow: step 4, the yellow cross\n(F R U R' U' F').",
+   "hand": "Is your middle layer done?",
+   "stickers": [
+    "🧊",
+    "🔥"
+   ]
+  }
+ ]
+}

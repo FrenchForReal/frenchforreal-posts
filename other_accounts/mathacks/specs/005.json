@@ -1,0 +1,231 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "9*23 == 207",
+   "23*10 == 230",
+   "230-23 == 207",
+   "9 == 10-1",
+   "9*47 == 423",
+   "47*10 == 470",
+   "470-47 == 423",
+   "9*68 == 612",
+   "68*10 == 680",
+   "680-68 == 612",
+   "9*123 == 1107",
+   "123*10 == 1230",
+   "1230-123 == 1107",
+   "9*35 == 315",
+   "35*10 == 350",
+   "350-35 == 315",
+   "9*86 == 774",
+   "86*10 == 860",
+   "860-86 == 774",
+   "[9*n for n in [7,23,35,47,68,86,123,999]] == [10*n - n for n in [7,23,35,47,68,86,123,999]]"
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Math hack · 05",
+   "title": "× 9 for\nany number",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "9",
+       "none"
+      ],
+      [
+       "×",
+       "sub"
+      ],
+      [
+       "47",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "?",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 170
+   },
+   "sub": "No times table needed",
+   "sticker": "⚡"
+  },
+  {
+   "layout": "steps",
+   "kicker": "The trick",
+   "title": "× 10, then subtract",
+   "items": [
+    {
+     "label": "1",
+     "text": "Multiply the number by 10: just add a 0."
+    },
+    {
+     "label": "2",
+     "text": "Subtract the number itself."
+    },
+    {
+     "label": "=",
+     "text": "That's your answer."
+    }
+   ],
+   "hand": "because 9 = 10 − 1"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Example",
+   "title": "9 × 23 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "230",
+       "yellow"
+      ],
+      [
+       "−",
+       "sub"
+      ],
+      [
+       "23",
+       "blue"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "207",
+       "coral"
+      ]
+     ]
+    ],
+    "size": 150
+   },
+   "body": "23 × 10 = 230.\n230 − 23 = 207.",
+   "hand": "add a 0, take it away"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Again",
+   "title": "9 × 47 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "470",
+       "yellow"
+      ],
+      [
+       "−",
+       "sub"
+      ],
+      [
+       "47",
+       "blue"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "423",
+       "coral"
+      ]
+     ]
+    ],
+    "size": 150
+   },
+   "body": "47 × 10 = 470. Then 470 − 47 = 423.",
+   "hand": "the cover, solved"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Bigger numbers",
+   "title": "Bigger numbers too",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "9 × 68 = 612",
+     "9 × 123 = 1107"
+    ]
+   },
+   "body": "680 − 68 = 612.\n1230 − 123 = 1107.",
+   "hand": "subtract carefully"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Add a 0, then subtract",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "9 × 35 = ?",
+     "9 × 86 = ?"
+    ]
+   },
+   "hand": "answers on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answers",
+   "title": "Did you get them?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "9 × 35",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "315",
+       "yellow"
+      ]
+     ],
+     [
+      [
+       "9 × 86",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "774",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 140
+   },
+   "body": "350 − 35 = 315.\n860 − 86 = 774."
+  },
+  {
+   "layout": "cta",
+   "title": "× 9 is now easy",
+   "body": "Tomorrow: divide by 5 in one step (double, then ÷ 10).",
+   "hand": "Try it on 9 × your age",
+   "stickers": [
+    "🧠",
+    "⚡"
+   ]
+  }
+ ]
+}
