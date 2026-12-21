@@ -1,0 +1,22 @@
+{
+  "handle": "frenchforreal.daily",
+  "slides": [
+    {"type": "cover", "kicker": "REAL FRENCH #5", "emoji": "😌",
+     "title": "“T’inquiète” has nothing to do with worrying",
+     "sub": "You’ll hear it all day, often as a reply to “merci”. Here’s what it really means.",
+     "sticker": "say it to a friend!"},
+    {"type": "textbook", "kicker": "TEXTBOOK FRENCH", "big": "Ne t’inquiète pas", "meaning": "= don’t worry",
+     "stamp": "TOO LONG",
+     "body": ["Correct, and you’ll see it written.", "Out loud with friends? Most people cut it short."]},
+    {"type": "real", "kicker": "WHAT FRENCH PEOPLE SAY", "big": "T’inquiète", "phon": "sounds like “tan-kyet”", "emoji": "✅",
+     "body": ["The “ne” and the “pas” are gone.", "It means “don’t worry”, “no worries” or even “you’re welcome”."]},
+    {"type": "example", "kicker": "IN REAL LIFE", "title": "Hear it in context",
+     "lines": [["Merci pour hier !", "Thanks for yesterday!"], ["T’inquiète !", "No worries!"]],
+     "note": "Here it replaces “de rien”. Casual, all ages."},
+    {"type": "bonus", "kicker": "BONUS", "big": "Je gère", "phon": "= I’ve got this", "sms": "tkt je gère", "sms_emoji": "👍",
+     "body": ["Often heard as “t’inquiète, je gère”.", "In texts, younger people shorten it to “tkt”."],
+     "emoji": "💬"},
+    {"type": "cta", "title": "Now you sound French.",
+     "question": "How do you say “no worries” in your language?", "q_emoji": "👇"}
+  ]
+}
