@@ -1,0 +1,70 @@
+{
+ "handle": "frenchforreal.daily",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "REAL FRENCH #6",
+   "emoji": "🛋️",
+   "title": "The most relatable French phrase",
+   "sub": "For those days when you just can’t be bothered. You’ll hear it everywhere.",
+   "sticker": "so relatable!"
+  },
+  {
+   "type": "textbook",
+   "kicker": "TEXTBOOK FRENCH",
+   "big": "Je n’ai pas envie",
+   "meaning": "= I don’t feel like it",
+   "stamp": "TEXTBOOK",
+   "body": [
+    "Correct, and people do say it.",
+    "But when the real reason is laziness, there’s a better phrase."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WHAT FRENCH PEOPLE SAY",
+   "big": "J’ai la flemme",
+   "phon": "sounds like “zhay la flem”",
+   "emoji": "✅",
+   "body": [
+    "It means “I can’t be bothered”.",
+    "Casual, all ages. Add “de” + a verb: j’ai la flemme de…"
+   ]
+  },
+  {
+   "type": "example",
+   "kicker": "IN REAL LIFE",
+   "title": "Hear it in context",
+   "lines": [
+    [
+     "J’ai la flemme de cuisiner ce soir.",
+     "Can’t be bothered to cook tonight."
+    ],
+    [
+     "On commande une pizza ?",
+     "Shall we order a pizza?"
+    ]
+   ],
+   "note": "Casual: fine with friends, not with your boss."
+  },
+  {
+   "type": "bonus",
+   "kicker": "BONUS",
+   "big": "Flemmard",
+   "phon": "= a lazy person",
+   "sms": "trop la flemme",
+   "sms_emoji": "😴",
+   "body": [
+    "“Quel flemmard !” = What a lazy bum! (flemmarde for a woman)",
+    "In texts, just “flemme” or “la flemme” works too."
+   ],
+   "emoji": "💬"
+  },
+  {
+   "type": "cta",
+   "title": "Now you sound French.",
+   "question": "What do you always have la flemme to do?",
+   "q_emoji": "👇"
+  }
+ ]
+}
