@@ -1,0 +1,231 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "85/5 == 17",
+   "85*2 == 170",
+   "170/10 == 17",
+   "135/5 == 27",
+   "135*2 == 270",
+   "270/10 == 27",
+   "240/5 == 48",
+   "240*2 == 480",
+   "480/10 == 48",
+   "47/5 == 9.4",
+   "47*2 == 94",
+   "94/10 == 9.4",
+   "65/5 == 13",
+   "65*2 == 130",
+   "130/10 == 13",
+   "320/5 == 64",
+   "320*2 == 640",
+   "640/10 == 64",
+   "5 == 10/2",
+   "[n/5 for n in [47,65,85,135,240,320]] == [n*2/10 for n in [47,65,85,135,240,320]]"
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Math hack · 06",
+   "title": "÷ 5 in\none step",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "85",
+       "none"
+      ],
+      [
+       "÷",
+       "sub"
+      ],
+      [
+       "5",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "?",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 170
+   },
+   "sub": "No long division needed",
+   "sticker": "⚡"
+  },
+  {
+   "layout": "steps",
+   "kicker": "The trick",
+   "title": "Double, then ÷ 10",
+   "items": [
+    {
+     "label": "1",
+     "text": "Double the number."
+    },
+    {
+     "label": "2",
+     "text": "Divide by 10: drop the last 0, or move the decimal point one place left."
+    },
+    {
+     "label": "=",
+     "text": "That's your answer."
+    }
+   ],
+   "hand": "because 5 = 10 ÷ 2"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Example",
+   "title": "85 ÷ 5 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "170",
+       "yellow"
+      ],
+      [
+       "÷",
+       "sub"
+      ],
+      [
+       "10",
+       "blue"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "17",
+       "coral"
+      ]
+     ]
+    ],
+    "size": 150
+   },
+   "body": "85 doubled is 170.\n170 ÷ 10 = 17.",
+   "hand": "the cover, solved"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Again",
+   "title": "135 ÷ 5 = ?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "270",
+       "yellow"
+      ],
+      [
+       "÷",
+       "sub"
+      ],
+      [
+       "10",
+       "blue"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "27",
+       "coral"
+      ]
+     ]
+    ],
+    "size": 150
+   },
+   "body": "135 doubled is 270. Drop the 0: 27.",
+   "hand": "double, drop the 0"
+  },
+  {
+   "layout": "explain",
+   "kicker": "More examples",
+   "title": "Works for any number",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "240 ÷ 5 = 48",
+     "47 ÷ 5 = 9.4"
+    ]
+   },
+   "body": "240 → 480 → 48.\n47 → 94 → 9.4.",
+   "hand": "move the decimal point"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Double, then ÷ 10",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "65 ÷ 5 = ?",
+     "320 ÷ 5 = ?"
+    ]
+   },
+   "hand": "answers on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answers",
+   "title": "Did you get them?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "65 ÷ 5",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "13",
+       "yellow"
+      ]
+     ],
+     [
+      [
+       "320 ÷ 5",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "64",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 140
+   },
+   "body": "65 → 130 → 13.\n320 → 640 → 64."
+  },
+  {
+   "layout": "cta",
+   "title": "÷ 5 is now easy",
+   "body": "Tomorrow: any tip in seconds (10%, then halves).",
+   "hand": "Try it on your next bill",
+   "stickers": [
+    "🧠",
+    "⚡"
+   ]
+  }
+ ]
+}

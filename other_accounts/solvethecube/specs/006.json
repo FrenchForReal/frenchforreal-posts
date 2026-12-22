@@ -1,0 +1,42 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {"setup": "F U R U' R' F'", "alg": "F R U R' U' F'", "expect": "solved"},
+   {"setup": "F U R U' R' F' F U R U' R' F'", "alg": "F R U R' U' F' F R U R' U' F'", "expect": "solved"},
+   {"setup": "F U R U' R' F' F U R U' R' F' U2 F U R U' R' F'", "alg": "F R U R' U' F' U2 F R U R' U' F' F R U R' U' F'", "expect": "solved"},
+   {"setup": "F U R U' R' F' F U R U' R' F' U2", "alg": "U2 F R U R' U' F' F R U R' U' F'", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Beginner's method · Step 4", "title": "The yellow\ncross",
+   "visual": {"type": "iso", "alg": "F R U R' U' F'"},
+   "pill": "Step 4 of 7", "sub": "One move, used up to 3 times", "sticker": "🟡"},
+  {"layout": "explain", "kicker": "The move", "title": "F R U R' U' F'",
+   "visual": {"type": "alg", "moves": "F R U R' U' F'"},
+   "body": "6 moves: F, then R U R' U', then F'. Yellow on top. Look only at the 4 yellow edges, not the corners.",
+   "hand": "your first two layers stay solved"},
+  {"layout": "explain", "kicker": "Case 1", "title": "A line",
+   "visual": {"type": "ll", "alg": "F R U R' U' F'"},
+   "body": "Hold the line left to right, not front to back. Do the move once. Cross done.",
+   "hand": "line flat, then go"},
+  {"layout": "explain", "kicker": "Case 2", "title": "An L",
+   "visual": {"type": "ll", "alg": "F R U R' U' F' F R U R' U' F'"},
+   "body": "Turn the top so the L points to the back and to the left. Do the move twice.",
+   "hand": "first a line, then the cross"},
+  {"layout": "explain", "kicker": "Case 3", "title": "A dot",
+   "visual": {"type": "ll", "alg": "F R U R' U' F' U2 F R U R' U' F' F R U R' U' F'"},
+   "body": "No yellow edge on top? Do the move once. You get an L. Now solve the L.",
+   "hand": "3 times at most"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "You see this L.\nWhat do you do?",
+   "visual": {"type": "ll", "alg": "U2 F R U R' U' F' F R U R' U' F'"},
+   "hand": "answer on the next slide"},
+  {"layout": "answer", "kicker": "Answer", "title": "U2, then the move twice",
+   "visual": {"type": "ll", "alg": "F R U R' U' F' F R U R' U' F'"},
+   "body": "U2 turns the L to the back and left. Then do F R U R' U' F' two times.",
+   "hand": "L at back-left, always"},
+  {"layout": "cta", "title": "Step 4 complete",
+   "body": "Tomorrow: step 5, match the yellow edges\n(R U R' U R U2 R').",
+   "hand": "Dot, L or line: which one did you get?", "stickers": ["🧊", "🔥"]}
+ ]
+}
