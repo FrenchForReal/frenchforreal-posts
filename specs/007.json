@@ -1,0 +1,69 @@
+{
+ "handle": "frenchforreal.daily",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "REAL FRENCH #7",
+   "emoji": "😘",
+   "title": "La bise: how many kisses?",
+   "sub": "It depends where you are in France. Here’s what to expect.",
+   "sticker": "1, 2, 3 or 4?"
+  },
+  {
+   "type": "textbook",
+   "kicker": "TEXTBOOK FRENCH",
+   "big": "Se serrer la main",
+   "meaning": "= to shake hands",
+   "stamp": "TOO STIFF",
+   "body": [
+    "Normal at work or with someone new.",
+    "With friends and family? It feels too cold."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WHAT FRENCH PEOPLE DO",
+   "big": "La bise",
+   "phon": "sounds like “lah beez”",
+   "emoji": "✅",
+   "body": [
+    "A light kiss on each cheek. Cheeks touch, lips kiss the air.",
+    "With friends, family, friends of friends."
+   ]
+  },
+  {
+   "type": "example",
+   "kicker": "IN REAL LIFE",
+   "title": "Hear it in context",
+   "lines": [
+    [
+     "On se fait la bise ?",
+     "Shall we do the bise?"
+    ],
+    [
+     "Je te fais pas la bise, je suis malade.",
+     "I won’t kiss you, I’m sick."
+    ]
+   ],
+   "note": "Casual. Not sure? Let the other person lead."
+  },
+  {
+   "type": "bonus",
+   "kicker": "BONUS",
+   "big": "How many?",
+   "phon": "it depends on the region",
+   "sms": "bisous !",
+   "sms_emoji": "😘",
+   "body": [
+    "2 in most of France, 3 in parts of the south, sometimes 4 in the north.",
+    "In texts, end with “bisous” or “bises”."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Now you greet like a local.",
+   "question": "Handshake, hug or bise in your country?",
+   "q_emoji": "👇"
+  }
+ ]
+}
