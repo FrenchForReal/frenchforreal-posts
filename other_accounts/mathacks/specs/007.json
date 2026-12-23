@@ -1,0 +1,201 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "4600*10//100 == 460",
+   "460//2 == 230",
+   "460 + 230 == 690",
+   "4600*15//100 == 690",
+   "2*460 == 920",
+   "4600*20//100 == 920",
+   "6000*10//100 == 600",
+   "600//2 == 300",
+   "600 + 300 == 900",
+   "6000*15//100 == 900",
+   "3500*10//100 == 350",
+   "2*350 == 700",
+   "3500*20//100 == 700",
+   "5*2 == 10",
+   "10+5 == 15",
+   "2*10 == 20",
+   "8*50 == 50*8"
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Math hack · 07",
+   "title": "Any tip in\nseconds",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "15%",
+       "none"
+      ],
+      [
+       "of",
+       "sub"
+      ],
+      [
+       "$46",
+       "none"
+      ],
+      [
+       "=",
+       "sub"
+      ],
+      [
+       "?",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 135
+   },
+   "sub": "10%, then halves",
+   "sticker": "💸"
+  },
+  {
+   "layout": "steps",
+   "kicker": "The trick",
+   "title": "10%, then halves",
+   "items": [
+    {
+     "label": "1",
+     "text": "Find 10%: move the decimal point one place left."
+    },
+    {
+     "label": "2",
+     "text": "Halve it: half of 10% is 5%."
+    },
+    {
+     "label": "3",
+     "text": "For 15%: add 10% and 5%."
+    },
+    {
+     "label": "4",
+     "text": "For 20%: double the 10%."
+    }
+   ],
+   "hand": "no calculator needed"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Example",
+   "title": "10% of $46",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "$46",
+       "yellow"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "$4.60",
+       "coral"
+      ]
+     ]
+    ],
+    "size": 150
+   },
+   "body": "Move the decimal point one place left.\n46.0 becomes 4.60.",
+   "hand": "step 1 done"
+  },
+  {
+   "layout": "explain",
+   "kicker": "15% tip",
+   "title": "15% of $46 = ?",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "10% = $4.60",
+     "5% = $2.30"
+    ]
+   },
+   "body": "Half of 4.60 is 2.30.\n4.60 + 2.30 = 6.90. Tip: $6.90.",
+   "hand": "the cover, solved"
+  },
+  {
+   "layout": "explain",
+   "kicker": "20% tip",
+   "title": "20% of $46 = ?",
+   "visual": {
+    "type": "big",
+    "text": "2 × $4.60 = $9.20",
+    "size": 88
+   },
+   "body": "20% is two times 10%.\nDouble 4.60: $9.20.",
+   "hand": "just double the 10%"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "10%, then halves",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "15% of $60 = ?",
+     "20% of $35 = ?"
+    ]
+   },
+   "hand": "answers on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answers",
+   "title": "Did you get them?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "15% of $60",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "$9",
+       "yellow"
+      ]
+     ],
+     [
+      [
+       "20% of $35",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "$7",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 120
+   },
+   "body": "$60: 10% is 6, 5% is 3, so 9.\n$35: 10% is 3.50, doubled is 7."
+  },
+  {
+   "layout": "cta",
+   "title": "Tips are now easy",
+   "body": "Tomorrow: x% of y = y% of x\n(8% of 50 = 50% of 8).",
+   "hand": "Try it on your next bill",
+   "stickers": [
+    "🧠",
+    "⚡"
+   ]
+  }
+ ]
+}
