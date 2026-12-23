@@ -1,0 +1,121 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {
+    "setup": "R U2 R' U' R U' R'",
+    "alg": "R U R' U R U2 R'",
+    "expect": "solved"
+   },
+   {
+    "setup": "U' R U2 R' U' R U' R'",
+    "alg": "R U R' U R U2 R' U",
+    "expect": "solved"
+   },
+   {
+    "setup": "U' U' R U2 R' U' R U' R' U U U' R U2 R' U' R U' R'",
+    "alg": "R U R' U R U2 R' U U' U' R U R' U R U2 R' U U",
+    "expect": "solved"
+   },
+   {
+    "setup": "U' U' R U2 R' U' R U' R' U",
+    "alg": "U' R U R' U R U2 R' U U",
+    "expect": "solved"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Beginner's method · Step 5",
+   "title": "Match the\nyellow edges",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U R U2 R' U"
+   },
+   "pill": "Step 5 of 7",
+   "sub": "7 moves, then one U",
+   "sticker": "🟡"
+  },
+  {
+   "layout": "explain",
+   "kicker": "The goal",
+   "title": "Edge on its center",
+   "visual": {
+    "type": "face",
+    "face": "F",
+    "alg": "R U R' U R U2 R' U",
+    "hl": [
+     "row",
+     0
+    ]
+   },
+   "body": "Your yellow cross is done. Now each top edge must match the center below it. First, turn the top until 2 edges match.",
+   "hand": "here: red edge, green center"
+  },
+  {
+   "layout": "explain",
+   "kicker": "The move",
+   "title": "R U R' U R U2 R'",
+   "visual": {
+    "type": "alg",
+    "moves": "R U R' U R U2 R' U"
+   },
+   "body": "7 moves, then one extra U at the end. Yellow stays on top. It swaps the front and left edges.",
+   "hand": "back and right stay put"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Case 1",
+   "title": "2 edges side by side",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U R U2 R' U"
+   },
+   "body": "Hold the cube so they are at the back and on the right. Do the move once. All 4 edges match.",
+   "hand": "back + right, then go"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Case 2",
+   "title": "2 edges opposite",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U R U2 R' U U' U' R U R' U R U2 R' U U"
+   },
+   "body": "Do the move once. Turn the top until 2 side-by-side edges match. Now solve it like case 1.",
+   "hand": "2 times at most"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Front and right\nmatch. Now what?",
+   "visual": {
+    "type": "iso",
+    "alg": "U' R U R' U R U2 R' U U"
+   },
+   "hand": "answer on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answer",
+   "title": "Turn the cube, then go",
+   "visual": {
+    "type": "iso",
+    "alg": "R U R' U R U2 R' U"
+   },
+   "body": "Turn the whole cube so they sit at the back and on the right. Then do the move once.",
+   "hand": "never turn the top here"
+  },
+  {
+   "layout": "cta",
+   "title": "Step 5 complete",
+   "body": "Tomorrow: step 6, place the yellow corners\n(U R U' L' U R' U' L).",
+   "hand": "Case 1 or case 2: which did you get?",
+   "stickers": [
+    "🧊",
+    "🔥"
+   ]
+  }
+ ]
+}
