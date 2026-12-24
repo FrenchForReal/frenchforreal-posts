@@ -33,7 +33,7 @@
   "day": 6,
   "category": "Division",
   "topic": "Divide by 5 in one step (double, then /10)",
-  "status": "scheduled"
+  "status": "published"
  },
  {
   "day": 7,
@@ -45,7 +45,7 @@
   "day": 8,
   "category": "Percentages",
   "topic": "x% of y = y% of x (8% of 50 = 50% of 8)",
-  "status": "todo"
+  "status": "scheduled"
  },
  {
   "day": 9,
