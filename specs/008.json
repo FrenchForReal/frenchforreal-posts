@@ -1,0 +1,69 @@
+{
+ "handle": "frenchforreal.daily",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "REAL FRENCH #8",
+   "emoji": "👂",
+   "title": "Where did the “il” go?",
+   "sub": "French people almost never say “il y a” out loud. Here’s what you’ll hear instead.",
+   "sticker": "listen closely!"
+  },
+  {
+   "type": "textbook",
+   "kicker": "TEXTBOOK FRENCH",
+   "big": "Il y a",
+   "meaning": "= there is / there are",
+   "stamp": "TEXTBOOK",
+   "body": [
+    "Correct, and what you write.",
+    "Out loud, most people drop the “il”."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WHAT FRENCH PEOPLE SAY",
+   "big": "Y a",
+   "phon": "sounds like “yah”",
+   "emoji": "✅",
+   "body": [
+    "Same meaning, one syllable.",
+    "Everyday speech, all ages. Keep “il y a” for writing."
+   ]
+  },
+  {
+   "type": "example",
+   "kicker": "IN REAL LIFE",
+   "title": "Hear it in context",
+   "lines": [
+    [
+     "Y a du monde ce soir !",
+     "It’s packed tonight!"
+    ],
+    [
+     "Y a plus de pain.",
+     "There’s no bread left."
+    ]
+   ],
+   "note": "The “ne” disappears too: y a pas, y a plus."
+  },
+  {
+   "type": "bonus",
+   "kicker": "BONUS",
+   "big": "Y a quoi ?",
+   "phon": "“what’s up?”",
+   "sms": "y a pas de souci",
+   "sms_emoji": "👍",
+   "body": [
+    "“Y a quoi ?” = what’s up? what’s going on?",
+    "“Y a pas de souci” = no problem, sure thing."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Now you sound French.",
+   "question": "Which French contraction surprised you most?",
+   "q_emoji": "👇"
+  }
+ ]
+}
