@@ -1,0 +1,43 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {"setup": "L' U R U' L U R' U'", "alg": "U R U' L' U R' U' L", "expect": "solved"},
+   {"setup": "L' U R U' L U R' U' L' U R U' L U R' U'", "alg": "U R U' L' U R' U' L U R U' L' U R' U' L", "expect": "solved"},
+   {"setup": "U L' U R U' L U R' U' U' L' U R U' L U R' U'", "alg": "U R U' L' U R' U' L U U R U' L' U R' U' L U'", "expect": "solved"},
+   {"setup": "U2 L' U R U' L U R' U' U2", "alg": "U2 U R U' L' U R' U' L U2", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Beginner's method · Step 6", "title": "Place the\nyellow corners",
+   "visual": {"type": "iso", "alg": "U R U' L' U R' U' L"},
+   "pill": "Step 6 of 7", "sub": "One 8-move trick, used up to 3 times", "sticker": "🟡"},
+  {"layout": "explain", "kicker": "The goal", "title": "Right spot, any twist",
+   "visual": {"type": "ll", "alg": "U R U' L' U R' U' L"},
+   "body": "A corner is in its spot when its 3 colors match the 3 centers around it. Yellow can face sideways for now.",
+   "hand": "we fix the twist tomorrow"},
+  {"layout": "explain", "kicker": "The move", "title": "U R U' L' U R' U' L",
+   "visual": {"type": "alg", "moves": "U R U' L' U R' U' L"},
+   "body": "8 moves. Yellow on top. The front-right corner stays put. The other 3 corners swap around.",
+   "hand": "your edges stay solved"},
+  {"layout": "explain", "kicker": "Case 1", "title": "One corner is right",
+   "visual": {"type": "ll", "alg": "U R U' L' U R' U' L"},
+   "body": "Hold that corner at the front right. Do the move. Not done yet? Do it one more time.",
+   "hand": "2 times at most"},
+  {"layout": "explain", "kicker": "Case 2", "title": "No corner is right",
+   "visual": {"type": "ll", "alg": "U R U' L' U R' U' L U U R U' L' U R' U' L U'"},
+   "body": "Do the move once, from any side. Now one corner is right. Solve it like case 1.",
+   "hand": "then back to case 1"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Only the back-left\ncorner is right.",
+   "visual": {"type": "ll", "alg": "U2 U R U' L' U R' U' L U2"},
+   "body": "What do you do first?",
+   "hand": "answer on the next slide"},
+  {"layout": "answer", "kicker": "Answer", "title": "Turn the cube, then go",
+   "visual": {"type": "alg", "moves": "U R U' L' U R' U' L"},
+   "body": "Turn the whole cube so that corner sits at the front right. Yellow stays on top. Then do the move.",
+   "hand": "the right corner goes front-right"},
+  {"layout": "cta", "title": "Step 6 complete",
+   "body": "Tomorrow: step 7, the last one.\nTwist the yellow corners (R' D' R D).",
+   "hand": "Case 1 or case 2: which did you get?", "stickers": ["🧊", "🔥"]}
+ ]
+}

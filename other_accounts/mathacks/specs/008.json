@@ -1,0 +1,56 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "8*50/100 == 4",
+   "50*8/100 == 4",
+   "50/100*8 == 4",
+   "8//2 == 4",
+   "8*50 == 400",
+   "400/100 == 4",
+   "4*75/100 == 3",
+   "75*4/100 == 3",
+   "4//4 == 1",
+   "3*1 == 3",
+   "12*25/100 == 3",
+   "25*12/100 == 3",
+   "12//4 == 3",
+   "18*50/100 == 9",
+   "50*18/100 == 9",
+   "18//2 == 9"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 08", "title": "Flip the\npercentage",
+   "visual": {"type": "tiles", "rows": [[["8%", "none"], ["of", "sub"], ["50", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 140},
+   "sub": "x% of y = y% of x", "sticker": "🔄"},
+  {"layout": "steps", "kicker": "The trick", "title": "Swap the two numbers",
+   "items": [
+    {"label": "1", "text": "x% of y is the same as y% of x."},
+    {"label": "2", "text": "Looks hard? Swap the two numbers."},
+    {"label": "3", "text": "Pick the side that is easy, like 50% or 25%."}
+   ],
+   "hand": "same answer, less work"},
+  {"layout": "explain", "kicker": "Example", "title": "8% of 50 = ?",
+   "visual": {"type": "tiles", "rows": [[["8% of 50", "none"], ["→", "sub"], ["50% of 8", "yellow"]]], "size": 112},
+   "body": "50% means half.\nHalf of 8 is 4. So 8% of 50 = 4.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "Same multiplication",
+   "visual": {"type": "cards", "items": ["8 × 50 ÷ 100 = 4", "50 × 8 ÷ 100 = 4"]},
+   "body": "A percentage is a multiplication, then ÷ 100.\n8 × 50 and 50 × 8 are both 400.",
+   "hand": "order does not matter"},
+  {"layout": "explain", "kicker": "Example 2", "title": "4% of 75 = ?",
+   "visual": {"type": "tiles", "rows": [[["4% of 75", "none"], ["→", "sub"], ["75% of 4", "yellow"]]], "size": 112},
+   "body": "25% of 4 is 1. So 75% of 4 is 3.\n4% of 75 = 3.",
+   "hand": "75% is three quarters"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Flip, then solve",
+   "visual": {"type": "cards", "items": ["12% of 25 = ?", "18% of 50 = ?"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["12% of 25", "none"], ["→", "sub"], ["3", "yellow"]], [["18% of 50", "none"], ["→", "sub"], ["9", "yellow"]]], "size": 120},
+   "body": "25% of 12 is a quarter of 12: 3.\n50% of 18 is half of 18: 9."},
+  {"layout": "cta", "title": "Flip it, save time",
+   "body": "Tomorrow: add from left to right,\nthe way you read.",
+   "hand": "Which percentage will you flip first?", "stickers": ["🧠", "⚡"]}
+ ]
+}
