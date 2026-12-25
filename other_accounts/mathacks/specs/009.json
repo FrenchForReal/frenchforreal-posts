@@ -1,0 +1,59 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "47 + 38 == 85",
+   "40 + 30 == 70",
+   "7 + 8 == 15",
+   "70 + 15 == 85",
+   "365 + 248 == 613",
+   "300 + 200 == 500",
+   "60 + 40 == 100",
+   "5 + 8 == 13",
+   "500 + 100 + 13 == 613",
+   "600 + 13 == 613",
+   "56 + 27 == 83",
+   "50 + 20 == 70",
+   "6 + 7 == 13",
+   "70 + 13 == 83",
+   "234 + 152 == 386",
+   "200 + 100 == 300",
+   "30 + 50 == 80",
+   "4 + 2 == 6",
+   "300 + 80 + 6 == 386"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 09", "title": "Add from\nleft to right",
+   "visual": {"type": "tiles", "rows": [[["47", "none"], ["+", "sub"], ["38", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 140},
+   "sub": "Big parts first, the way you read", "sticker": "➡️"},
+  {"layout": "steps", "kicker": "The trick", "title": "Big parts first",
+   "items": [
+    {"label": "1", "text": "Add the tens (or hundreds) first."},
+    {"label": "2", "text": "Then add the ones."},
+    {"label": "3", "text": "Join the two results."}
+   ],
+   "hand": "no carrying in your head"},
+  {"layout": "explain", "kicker": "Example", "title": "47 + 38 = ?",
+   "visual": {"type": "cards", "items": ["40 + 30 = 70", "7 + 8 = 15", "70 + 15 = 85"]},
+   "body": "Tens first: 70. Ones next: 15.\nSo 47 + 38 = 85.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "You know the size first",
+   "visual": {"type": "big", "text": "47 + 38 = 70 + …"},
+   "body": "After step 1 you already know the answer is 70 and a bit. The ones just finish the job.",
+   "hand": "big part = most of the answer"},
+  {"layout": "explain", "kicker": "Example 2", "title": "365 + 248 = ?",
+   "visual": {"type": "cards", "items": ["300 + 200 = 500", "60 + 40 = 100", "5 + 8 = 13"]},
+   "body": "500, then 600, then 613.\nSo 365 + 248 = 613.",
+   "hand": "works with 3 digits too"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Left to right",
+   "visual": {"type": "cards", "items": ["56 + 27 = ?", "234 + 152 = ?"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["56 + 27", "none"], ["→", "sub"], ["83", "yellow"]], [["234 + 152", "none"], ["→", "sub"], ["386", "yellow"]]], "size": 120},
+   "body": "70, then 13: 83.\n300, then 80, then 6: 386."},
+  {"layout": "cta", "title": "Read it, add it",
+   "body": "Tomorrow: subtract by\nrounding first.",
+   "hand": "What did you get for 47 + 38?", "stickers": ["🧠", "⚡"]}
+ ]
+}

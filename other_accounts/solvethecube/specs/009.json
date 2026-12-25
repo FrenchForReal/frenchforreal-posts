@@ -1,0 +1,47 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {"setup": "D' R' D R D' R' D R", "alg": "R' D' R D R' D' R D", "expect": "solved"},
+   {"setup": "D' R' D R D' R' D R D' R' D R D' R' D R", "alg": "R' D' R D R' D' R D R' D' R D R' D' R D", "expect": "solved"},
+   {"setup": "U D' R' D R D' R' D R D' R' D R D' R' D R U' D' R' D R D' R' D R", "alg": "R' D' R D R' D' R D U R' D' R D R' D' R D R' D' R D R' D' R D U'", "expect": "solved"},
+   {"setup": "U D' R' D R D' R' D R U' D' R' D R D' R' D R D' R' D R D' R' D R", "alg": "R' D' R D R' D' R D R' D' R D R' D' R D U R' D' R D R' D' R D U'", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Beginner's method · Step 7", "title": "Twist the\nyellow corners",
+   "visual": {"type": "iso", "alg": "R' D' R D R' D' R D U R' D' R D R' D' R D R' D' R D R' D' R D U'"},
+   "pill": "Step 7 of 7", "sub": "The last step: 4 moves on repeat", "sticker": "🏁"},
+  {"layout": "explain", "kicker": "The goal", "title": "Yellow up on every corner",
+   "visual": {"type": "ll", "alg": "R' D' R D R' D' R D U R' D' R D R' D' R D R' D' R D R' D' R D U'"},
+   "body": "Every corner is in its spot now. Some show yellow on the side. We twist them in place.",
+   "hand": "only the twist is wrong"},
+  {"layout": "explain", "kicker": "The move", "title": "R' D' R D",
+   "visual": {"type": "alg", "moves": "R' D' R D"},
+   "body": "Yellow on top. A twisted corner at the front right. Repeat the 4 moves until yellow faces up.",
+   "hand": "2 or 4 times"},
+  {"layout": "steps", "kicker": "The golden rules", "title": "Trust the process",
+   "items": [
+    {"label": "1", "text": "Mid-way the cube looks broken. That is normal."},
+    {"label": "2", "text": "Yellow faces up? Stop repeating."},
+    {"label": "3", "text": "Turn only the top (U) to bring the next twisted corner to the front right."},
+    {"label": "4", "text": "Never turn the whole cube."}
+   ],
+   "hand": "the bottom fixes itself"},
+  {"layout": "explain", "kicker": "Example", "title": "Two twisted corners",
+   "visual": {"type": "ll", "alg": "R' D' R D R' D' R D U R' D' R D R' D' R D R' D' R D R' D' R D U'"},
+   "body": "Front right: yellow faces right, so 2 times. Then U. Yellow now faces front, so 4 times. Then U'.",
+   "hand": "yellow right: 2, yellow front: 4"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Yellow faces the front.",
+   "visual": {"type": "ll", "alg": "R' D' R D R' D' R D R' D' R D R' D' R D U R' D' R D R' D' R D U'"},
+   "body": "How many times do you repeat R' D' R D on the front-right corner?",
+   "hand": "answer on the next slide"},
+  {"layout": "answer", "kicker": "Answer", "title": "4 times",
+   "visual": {"type": "alg", "moves": "R' D' R D"},
+   "body": "Yellow faces front: 4 times. Then U brings the next corner. Its yellow faces right: 2 times. Then U'.",
+   "hand": "and the cube is solved"},
+  {"layout": "cta", "title": "You solved the cube",
+   "body": "Tomorrow: the whole beginner\nmethod on one page.",
+   "hand": "Did you finish your first solve?", "stickers": ["🧊", "🎉"]}
+ ]
+}
