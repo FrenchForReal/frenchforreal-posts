@@ -1,0 +1,57 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "83 - 29 == 54",
+   "29 + 1 == 30",
+   "83 - 30 == 53",
+   "53 + 1 == 54",
+   "245 - 98 == 147",
+   "98 + 2 == 100",
+   "245 - 100 == 145",
+   "145 + 2 == 147",
+   "72 - 19 == 53",
+   "72 - 20 == 52",
+   "52 + 1 == 53",
+   "516 - 197 == 319",
+   "516 - 200 == 316",
+   "316 + 3 == 319",
+   "-30 == -29 - 1",
+   "197 + 3 == 200",
+   "19 + 1 == 20"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 10", "title": "Subtract by\nrounding first",
+   "visual": {"type": "tiles", "rows": [[["83", "none"], ["−", "sub"], ["29", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 140},
+   "sub": "Take away a round number, then fix it", "sticker": "🎯"},
+  {"layout": "steps", "kicker": "The trick", "title": "Round, then fix",
+   "items": [
+    {"label": "1", "text": "Round the number you take away up to a round number."},
+    {"label": "2", "text": "Subtract the round number."},
+    {"label": "3", "text": "Add back what you rounded by."}
+   ],
+   "hand": "no borrowing needed"},
+  {"layout": "explain", "kicker": "Example", "title": "83 − 29 = ?",
+   "visual": {"type": "cards", "items": ["29 → 30 (+1)", "83 − 30 = 53", "53 + 1 = 54"]},
+   "body": "Take away 30, then give back 1.\nSo 83 − 29 = 54.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why add back?", "title": "You took too much",
+   "visual": {"type": "big", "text": "−30 = −29 − 1"},
+   "body": "Taking away 30 removes 1 more than 29. So you give that 1 back.",
+   "hand": "took 1 extra, return 1"},
+  {"layout": "explain", "kicker": "Example 2", "title": "245 − 98 = ?",
+   "visual": {"type": "cards", "items": ["98 → 100 (+2)", "245 − 100 = 145", "145 + 2 = 147"]},
+   "body": "Take away 100, then give back 2.\nSo 245 − 98 = 147.",
+   "hand": "best when close to a round number"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Round first",
+   "visual": {"type": "cards", "items": ["72 − 19 = ?", "516 − 197 = ?"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["72 − 19", "none"], ["→", "sub"], ["53", "yellow"]], [["516 − 197", "none"], ["→", "sub"], ["319", "yellow"]]], "size": 120},
+   "body": "72 − 20 = 52, plus 1: 53.\n516 − 200 = 316, plus 3: 319."},
+  {"layout": "cta", "title": "Round it, fix it",
+   "body": "Tomorrow: ×4 = double,\nthen double again.",
+   "hand": "What did you get for 83 − 29?", "stickers": ["🧠", "⚡"]}
+ ]
+}
