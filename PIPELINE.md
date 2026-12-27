@@ -33,3 +33,26 @@ Publication : **Buffer** (plan gratuit, max 10 posts programmés à la fois).
   - Abonnés et messages privés : seulement si une source les fournit ; sinon le dire en une ligne (Buffer gratuit ne les donne pas).
   - Aperçu du post de demain (expression + accroche) + rappel : « réponds à ce mail ou écris à Claude avant 18h pour l'annuler ».
   - Toute erreur (post en échec dans Buffer, file pleine, connecteur absent).
+
+## Review of 2026-12-27 (days 1-10) — rules that override the ones above
+Findings: reach 0-1 per post (0 since day 3), 0 followers, account status all green (no restriction). The niche
+"learn french" rewards both Reels and saveable THEMED LISTS (e.g. a carousel "Most common French verbs, A1 to B2"
+got 8.7k likes; a reel of "phrases to use in an argument" got 2.1k). One single expression per post is too thin for
+people who don't know the account yet.
+
+1. FORMAT
+   - Monday to Saturday = REEL. Render the slides again without the swipe pill:
+     `python3 engine/render.py specs/NNN.json /tmp/NNN_reel --reel`, then
+     `python3 other_accounts/engine/make_reel.py /tmp/NNN_reel posts/NNN/reel.mp4 --seed N --slide-dur 3.6 --bg 27,42,74`,
+     check 2-3 frames (`ffmpeg -ss 4 -i posts/NNN/reel.mp4 -frames:v 1 f.png`), commit, upload the mp4 with
+     upload_asset (url) and create_post with `metadata.instagram = {type: "reel", shouldShareToFeed: true, isAiGenerated: false}`
+     and `assets: [{video: {id, metadata: {thumbnailOffset: 500}}}]`.
+   - SUNDAY = THEMED LIST CAROUSEL (6 images, normal post): "5 ways French people say ...", built around the plan's
+     expression of the day: cover with the theme, then 4 slides of layout "real", one expression each
+     (the day's expression + 3 close real-life alternatives, with register), then the cta. This is the post people save.
+2. HOOK: the cover must speak to someone who has never seen the account ("Stop saying X", "French people never say X",
+   "What 'X' really means"). Keep the slide content true to how French people really speak (never a caricature).
+3. CAPTION: hook line, the expression + meaning + one example in 2-3 lines, then an invitation to reply in French in
+   the comments ("Reply like a local: ..."). 3 to 5 hashtags, varied, among: #learnfrench #frenchphrases
+   #everydayfrench #speakfrench #frenchvocabulary #frenchslang #frenchlanguage #realfrench #frenchlearning.
+   Never the same caption template two days in a row.
