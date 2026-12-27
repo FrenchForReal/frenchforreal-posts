@@ -56,6 +56,8 @@ def pillbox(c, cx, cy, text, fill, fg, size=34, weight=800, emoji=None):
 def sticker(c, ch, cx, cy, size, angle=0):
     place(c, shadowed(outlined(emoji_img(ch, size), 9)), cx, cy, angle)
 
+SHOW_SWIPE = True
+
 def footer(c, t, i, n, handle):
     T(c, (90, H - 70), "@" + handle, font("sans", 30, 700), t["sub"], "lm")
     d = ImageDraw.Draw(c); x0 = W // 2 - (n - 1) * 13
@@ -63,7 +65,7 @@ def footer(c, t, i, n, handle):
         r = 7 if k == i else 5
         d.ellipse((x0 + 26 * k - r, H - 70 - r, x0 + 26 * k + r, H - 70 + r),
                   fill=t["accent"] if k == i else t["sub"])
-    if i < n - 1:
+    if i < n - 1 and SHOW_SWIPE:
         pillbox(c, W - 175, H - 70, "swipe", t["accent"], INK, 28, 800, "👉")
 
 def title(c, t, y, text, size=88, color=None, center=True, maxw=900):

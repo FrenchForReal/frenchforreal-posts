@@ -261,5 +261,8 @@ def build(spec, outdir):
     return paths
 
 if __name__ == "__main__":
+    # optional 3rd arg "--reel": hide the "swipe" pill (slides meant for a video Reel)
+    if "--reel" in sys.argv[3:]:
+        import engine2; engine2.SHOW_SWIPE = False
     spec = json.load(open(sys.argv[1]))
     print("\n".join(build(spec, sys.argv[2])))
