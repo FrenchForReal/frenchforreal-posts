@@ -37,3 +37,26 @@ Style: theme B (cream background, grid paper, Inter titles, coral hand-written n
    - mathacks: #mentalmath #mathtricks #mathhacks #math #maths #learnmath #brainteaser + 1 topic tag
 8. Set the plan entry status to "scheduled", commit and push.
 9. Before scheduling, check with `list_posts` that no post is already scheduled for that day on that channel (never post twice).
+
+## Review of 2026-12-27 (days 1-10) — rules that override the ones above
+
+Findings: reach 0-4 people per post, 0 followers, account status all green (no restriction). Causes: brand-new isolated
+account, carousels only, posts that only make sense as part of a series (step N of a method), the same 8 hashtags and
+caption template every day (one post was flagged as potential spam by Instagram on 2026-12-26).
+
+### solvethecube.daily (from day 11)
+1. FORMAT = REEL every day. Render the slides with the `--reel` flag (no "swipe" pill), then
+   `python3 engine/make_reel.py <account>/NNN_reel_slides <account>/NNN/reel.mp4 --seed N`
+   (original royalty-free music is generated inside the video; Buffer cannot attach music on this channel).
+   Commit reel.mp4, upload it with upload_asset (url), then create_post with
+   `assets: [{video: {id, metadata: {thumbnailOffset: 500}}}]` and `metadata.instagram = {type: "reel", shouldShareToFeed: true, isAiGenerated: false}`.
+   Keep the normal carousel PNGs in <account>/NNN/ too (archive), but publish only the reel.
+2. EVERY POST STANDS ALONE for someone who has never seen the account. The cover is a curiosity or benefit hook,
+   not a chapter title. Good patterns: a myth ("5 things cubers believe that keep them slow"), a surprising fact,
+   "NOOB vs PRO", "Stop doing X", "The 1 move that...", "Can you solve this in 1 move?". Never "Step N" as the hook
+   (you may say it on slide 2). Use the plan topic as the subject, but rewrite the angle into such a hook.
+3. Keep reels short: 6 slides max (cover, 3-4 content slides, quiz or punchline, cta). Big text, one idea per slide.
+4. CAPTION: 3-5 short lines, first line = hook, end with a QUESTION that invites a comment.
+   3 to 5 hashtags only, varied from day to day, chosen among: #rubikscube #speedcubing #cubing #cuber #rubiks
+   #rubikscubesolve #speedcube #puzzle #cubefacts #cubetips (+ 1 topic tag). Never the same caption template
+   two days in a row. No "Tomorrow:" line needed in the caption.
