@@ -51,7 +51,7 @@
   "day": 9,
   "category": "Addition",
   "topic": "Add from left to right",
-  "status": "scheduled"
+  "status": "published"
  },
  {
   "day": 10,
@@ -63,7 +63,7 @@
   "day": 11,
   "category": "Multiplication",
   "topic": "x4 = double, then double again",
-  "status": "todo"
+  "status": "scheduled"
  },
  {
   "day": 12,
