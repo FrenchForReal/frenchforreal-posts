@@ -1,0 +1,51 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "math": [
+   "40320 * 2187 * 479001600 * 2048 // 2 == 43252003274489856000",
+   "1*2*3*4*5*6*7*8 == 40320",
+   "3**7 == 2187",
+   "1*2*3*4*5*6*7*8*9*10*11*12 == 479001600",
+   "2**11 == 2048",
+   "43252003274489856000 / (365.25 * 86400) > 10**12",
+   "40320 * 3**8 * 479001600 * 2**12 == 12 * 43252003274489856000",
+   "2 * 3 * 2 == 12"
+  ],
+  "cube": []
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Cube fact", "title": "How many ways\nto mix a cube?",
+   "visual": {"type": "iso", "setup": "R U F' L2 D B' R2 U' F2 L"},
+   "pill": "43 quintillion", "sub": "And every single one can be solved", "sticker": "🤯"},
+  {"layout": "explain", "kicker": "The exact number", "title": "Over 43 quintillion",
+   "visual": {"type": "big", "text": "43,252,003,274,489,856,000", "size": 58},
+   "body": "That is about 43 billion billion positions. Only one of them is solved.",
+   "hand": "and you can reach it"},
+  {"layout": "steps", "kicker": "Where it comes from", "title": "Count the pieces",
+   "items": [
+    {"label": "1", "text": "8 corners: placed in 40,320 ways (8!), twisted in 2,187 ways (3^7)."},
+    {"label": "2", "text": "12 edges: placed in 479,001,600 ways (12!), flipped in 2,048 ways (2^11)."},
+    {"label": "3", "text": "Multiply it all, then divide by 2: two pieces can never swap alone."}
+   ],
+   "hand": "the last twist and flip are forced"},
+  {"layout": "explain", "kicker": "Try them all?", "title": "One per second...",
+   "visual": {"type": "big", "text": "> 1 trillion years", "size": 84},
+   "body": "Looking at one position every second, you would need more than a trillion years to see them all.",
+   "hand": "so we use algorithms instead"},
+  {"layout": "explain", "kicker": "The good news", "title": "20 moves or fewer",
+   "visual": {"type": "iso", "setup": ""},
+   "body": "Any position can be solved in 20 moves or fewer. Cubers call it God's number.",
+   "hand": "the beginner method uses more: fine!"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Is it still solvable?",
+   "visual": {"type": "cards", "items": ["A) Yes", "B) No"]},
+   "body": "You pop out two edges and put them back swapped. Can the cube still be solved?",
+   "hand": "answer on the next slide"},
+  {"layout": "answer", "kicker": "Answer", "title": "B) No",
+   "visual": {"type": "big", "text": "1 in 12", "size": 120},
+   "body": "Turning never swaps just two pieces. If you rebuild a cube at random, only 1 in 12 can be solved.",
+   "hand": "the divide-by-2 in action"},
+  {"layout": "cta", "title": "Save this fact",
+   "body": "Tomorrow: quiz! Which step of the\nbeginner method is this cube at?",
+   "hand": "Did you guess higher or lower?", "stickers": ["🧊", "🤯"]}
+ ]
+}

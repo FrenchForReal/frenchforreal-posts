@@ -1,0 +1,53 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "36 * 4 == 144",
+   "36 * 2 == 72",
+   "72 * 2 == 144",
+   "2 * 2 == 4",
+   "175 * 4 == 700",
+   "175 * 2 == 350",
+   "350 * 2 == 700",
+   "27 * 4 == 108",
+   "27 * 2 == 54",
+   "54 * 2 == 108",
+   "145 * 4 == 580",
+   "145 * 2 == 290",
+   "290 * 2 == 580"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 11", "title": "Times 4 in\nyour head",
+   "visual": {"type": "tiles", "rows": [[["36", "none"], ["×", "sub"], ["4", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 140},
+   "sub": "Double it, then double again", "sticker": "⚡"},
+  {"layout": "steps", "kicker": "The trick", "title": "Double, double",
+   "items": [
+    {"label": "1", "text": "Double the number."},
+    {"label": "2", "text": "Double the answer."},
+    {"label": "3", "text": "Done: you just multiplied by 4."}
+   ],
+   "hand": "doubling is easy, ×4 is not"},
+  {"layout": "explain", "kicker": "Example", "title": "36 × 4 = ?",
+   "visual": {"type": "cards", "items": ["36 → 72", "72 → 144"]},
+   "body": "Double 36: 72. Double 72: 144.\nSo 36 × 4 = 144.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "4 is 2 × 2",
+   "visual": {"type": "big", "text": "×4 = ×2 ×2"},
+   "body": "Doubling twice multiplies by 2, two times. And 2 × 2 = 4.",
+   "hand": "two small steps, one big one"},
+  {"layout": "explain", "kicker": "Example 2", "title": "175 × 4 = ?",
+   "visual": {"type": "cards", "items": ["175 → 350", "350 → 700"]},
+   "body": "Double 175: 350. Double 350: 700.\nSo 175 × 4 = 700.",
+   "hand": "works for big numbers too"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Double, double",
+   "visual": {"type": "cards", "items": ["27 × 4 = ?", "145 × 4 = ?"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["27 × 4", "none"], ["→", "sub"], ["108", "yellow"]], [["145 × 4", "none"], ["→", "sub"], ["580", "yellow"]]], "size": 120},
+   "body": "27 → 54 → 108.\n145 → 290 → 580."},
+  {"layout": "cta", "title": "Double it twice",
+   "body": "Tomorrow: ×25 = ÷4,\nthen ×100.",
+   "hand": "What did you get for 36 × 4?", "stickers": ["🧠", "⚡"]}
+ ]
+}
