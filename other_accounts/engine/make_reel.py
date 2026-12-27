@@ -92,10 +92,11 @@ def main():
     ap.add_argument("slides"); ap.add_argument("out")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--bg", default="246,240,228")
+    ap.add_argument("--slide-dur", type=float, default=3.2, help="seconds per content slide (math: 4.2, people need time to follow a calculation)")
     a = ap.parse_args()
     slides = sorted(glob.glob(os.path.join(a.slides, "[0-9][0-9].png")))
     if len(slides) < 2: raise SystemExit("need at least 2 slides")
-    durs = [2.4] + [3.2] * (len(slides) - 2) + [3.6]
+    durs = [2.4] + [a.slide_dur] * (len(slides) - 2) + [max(3.6, a.slide_dur)]
     T = 0.35
     total = sum(durs) - T * (len(slides) - 1)
     r, g, b = [int(v) for v in a.bg.split(",")]
