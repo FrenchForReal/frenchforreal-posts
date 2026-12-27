@@ -141,13 +141,15 @@ def background():
     im.alpha_composite(lay)
     return im
 
+SHOW_SWIPE = True
+
 def footer(c, i, n, handle):
     d = ImageDraw.Draw(c)
     d.text((80, H - 96), "@" + handle, font=font("sans", 30, 600), fill=MUTED)
     r, g = 7, 26; x0 = W - 80 - (n - 1) * g
     for k in range(n):
         d.ellipse((x0 + k * g - r, H - 80 - r, x0 + k * g + r, H - 80 + r), fill=CORAL if k == i else (90, 105, 135))
-    if i < n - 1:
+    if i < n - 1 and SHOW_SWIPE:
         place(c, pill("swipe", CREAM, NAVY, size=28, emoji="👉"), W / 2, H - 78, 0)
 
 def text_block(c, txt, x, y, f, color, maxw, gap=1.25):
@@ -262,6 +264,9 @@ def contact(paths, out, cols=3):
     sheet.save(out)
 
 if __name__ == "__main__":
+    # optional 3rd arg "--reel": hide the "swipe" pill (slides meant for a video Reel)
+    if "--reel" in sys.argv[3:]:
+        SHOW_SWIPE = False
     spec = json.load(open(sys.argv[1]))
     paths = build(spec, sys.argv[2])
     contact(paths, sys.argv[2] + "_apercu.png")
