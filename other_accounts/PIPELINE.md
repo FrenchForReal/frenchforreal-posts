@@ -45,8 +45,10 @@ account, carousels only, posts that only make sense as part of a series (step N 
 caption template every day (one post was flagged as potential spam by Instagram on 2026-12-26).
 
 ### solvethecube.daily (from day 11)
-1. FORMAT = REEL every day. Render the slides with the `--reel` flag (no "swipe" pill), then
-   `python3 engine/make_reel.py <account>/NNN_reel_slides <account>/NNN/reel.mp4 --seed N`
+1. FORMAT = REEL every day. After the normal render, render the slides again without the "swipe" pill:
+   `python3 engine/render_spec.py <account>/specs/NNN.json /tmp/NNN_reel --reel`, then
+   `python3 engine/make_reel.py /tmp/NNN_reel <account>/NNN/reel.mp4 --seed N`
+   and check 2-3 frames of the video (`ffmpeg -ss 4 -i reel.mp4 -frames:v 1 frame.png`).
    (original royalty-free music is generated inside the video; Buffer cannot attach music on this channel).
    Commit reel.mp4, upload it with upload_asset (url), then create_post with
    `assets: [{video: {id, metadata: {thumbnailOffset: 500}}}]` and `metadata.instagram = {type: "reel", shouldShareToFeed: true, isAiGenerated: false}`.
