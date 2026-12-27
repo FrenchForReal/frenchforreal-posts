@@ -62,3 +62,16 @@ caption template every day (one post was flagged as potential spam by Instagram 
    3 to 5 hashtags only, varied from day to day, chosen among: #rubikscube #speedcubing #cubing #cuber #rubiks
    #rubikscubesolve #speedcube #puzzle #cubefacts #cubetips (+ 1 topic tag). Never the same caption template
    two days in a row. No "Tomorrow:" line needed in the caption.
+
+### mathacks.daily (from day 11)
+Findings: reach 1-2 per post, 6 followers, 5 likes over 9 posts, account status green. Topics are right (the biggest
+faceless competitor, 110k followers, covers the same tricks) but the niche is Reels: in search "mental math", almost
+everything shown is a Reel with a challenge on the cover ("23 × 41 = ?"). Top comment on a 13k-like reel: "Go slower".
+1. FORMAT = REEL every day, same steps as solvethecube but with `--slide-dur 4.2` (people need time to follow a calculation).
+2. Cover = the challenge itself ("36 × 4 = ?") + a short benefit line. Hook phrasing in the caption's first line:
+   "Stop reaching for a calculator to ...", "Nobody taught you this at school: ...", "Can you do X in 3 seconds?".
+   Each trick stays standalone (it already is: keep it that way).
+3. 6 to 8 slides, ONE calculation step per slide (no slide with 3 steps at once).
+4. CAPTION: hook line, the trick in 1-2 lines, then a challenge that invites comments
+   ("Your turn: 27 × 4 and 145 × 4. Drop your answers below 👇"). 3 to 5 hashtags, varied, among:
+   #mentalmath #mathtricks #mathhacks #math #maths #learnmath #mathskills #brainteaser #numbers #studytips.
