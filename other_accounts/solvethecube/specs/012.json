@@ -1,0 +1,37 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {"setup": "F' U' F U R U R' U'", "alg": "U R U' R' U' F' U F", "expect": "solved"},
+   {"setup": "F U R U' R' F'", "alg": "F R U R' U' F'", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Cube quiz", "title": "Which step is\nthis cube at?",
+   "visual": {"type": "iso", "alg": "U R U' R' U' F' U F"},
+   "pill": "5-second test", "sub": "Learn to read any cube", "sticker": "🤔"},
+  {"layout": "steps", "kicker": "The trick", "title": "Read it bottom up",
+   "items": [
+    {"label": "1", "text": "Yellow on top. Is the white bottom layer done? If not: steps 1 and 2."},
+    {"label": "2", "text": "Is the middle layer done? If not: step 3."},
+    {"label": "3", "text": "Yellow cross on top? If not: step 4."},
+    {"label": "4", "text": "Then edges, corners, twist: steps 5 to 7."}
+   ],
+   "hand": "the first thing not done = your step"},
+  {"layout": "answer", "kicker": "Answer", "title": "Step 3",
+   "visual": {"type": "alg", "moves": "U R U' R' U' F' U F"},
+   "body": "The bottom layer is done, but the front-right middle edge is not in place. This move puts it in.",
+   "hand": "middle layer, edge goes right"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "And this one?",
+   "visual": {"type": "iso", "alg": "F R U R' U' F'"},
+   "body": "Two layers are done. Look at the top.",
+   "hand": "answer on the next slide"},
+  {"layout": "answer", "kicker": "Answer", "title": "Step 4",
+   "visual": {"type": "alg", "moves": "F R U R' U' F'"},
+   "body": "No yellow cross yet. Do this move until the cross shows up on top.",
+   "hand": "then steps 5, 6, 7"},
+  {"layout": "cta", "title": "Got both right?",
+   "body": "Next: the step 7 mistake\nthat scrambles your cube.",
+   "hand": "Which step are you stuck on?", "stickers": ["🧊", "🤔"]}
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "48 * 25 == 1200",
+   "48 / 4 == 12",
+   "48 / 2 == 24",
+   "24 / 2 == 12",
+   "12 * 100 == 1200",
+   "100 / 4 == 25",
+   "4 * 25 == 100",
+   "32 * 25 == 800",
+   "32 / 4 == 8",
+   "8 * 100 == 800",
+   "88 * 25 == 2200",
+   "88 / 4 == 22",
+   "22 * 100 == 2200"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 12", "title": "Times 25 in\n3 seconds",
+   "visual": {"type": "tiles", "rows": [[["48", "none"], ["×", "sub"], ["25", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 140},
+   "sub": "Divide by 4, then add two zeros", "sticker": "⚡"},
+  {"layout": "explain", "kicker": "Step 1", "title": "Divide by 4",
+   "visual": {"type": "big", "text": "48 ÷ 4 = 12"},
+   "body": "Half of 48 is 24.\nHalf of 24 is 12.",
+   "hand": "÷4 = half, then half again"},
+  {"layout": "explain", "kicker": "Step 2", "title": "Times 100",
+   "visual": {"type": "big", "text": "12 × 100 = 1200"},
+   "body": "Just add two zeros.\nSo 48 × 25 = 1200.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "25 is 100 ÷ 4",
+   "visual": {"type": "big", "text": "4 × 25 = 100"},
+   "body": "Four 25s make 100.\nSo ×25 is the same as ÷4, then ×100.",
+   "hand": "think of 4 quarters in a dollar"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Divide, then add 00",
+   "visual": {"type": "cards", "items": ["32 × 25 = ?", "88 × 25 = ?"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["32 × 25", "none"], ["→", "sub"], ["800", "yellow"]], [["88 × 25", "none"], ["→", "sub"], ["2200", "yellow"]]], "size": 120},
+   "body": "32 ÷ 4 = 8, then 800.\n88 ÷ 4 = 22, then 2200."},
+  {"layout": "cta", "title": "Quarter it, add 00",
+   "body": "Next: ×12 = ×10 + ×2.",
+   "hand": "How long did 48 × 25 take you?", "stickers": ["🧠", "⚡"]}
+ ]
+}
