@@ -63,7 +63,7 @@
   "day": 11,
   "category": "Multiplication",
   "topic": "x4 = double, then double again",
-  "status": "scheduled"
+  "status": "published"
  },
  {
   "day": 12,
@@ -75,7 +75,7 @@
   "day": 13,
   "category": "Multiplication",
   "topic": "x12 = x10 + x2",
-  "status": "todo"
+  "status": "scheduled"
  },
  {
   "day": 14,
