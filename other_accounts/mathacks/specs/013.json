@@ -1,0 +1,50 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "34 * 12 == 408",
+   "34 * 10 == 340",
+   "34 * 2 == 68",
+   "340 + 68 == 408",
+   "10 + 2 == 12",
+   "23 * 12 == 276",
+   "23 * 10 == 230",
+   "23 * 2 == 46",
+   "230 + 46 == 276",
+   "45 * 12 == 540",
+   "45 * 10 == 450",
+   "45 * 2 == 90",
+   "450 + 90 == 540"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 13", "title": "Times 12\nwithout a calculator",
+   "visual": {"type": "tiles", "rows": [[["34", "none"], ["×", "sub"], ["12", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 140},
+   "sub": "Split 12 into 10 + 2", "sticker": "⚡"},
+  {"layout": "explain", "kicker": "Step 1", "title": "Times 10",
+   "visual": {"type": "big", "text": "34 × 10 = 340"},
+   "body": "Just add a zero.",
+   "hand": "the easy part"},
+  {"layout": "explain", "kicker": "Step 2", "title": "Times 2",
+   "visual": {"type": "big", "text": "34 × 2 = 68"},
+   "body": "Just double it.",
+   "hand": "double 34"},
+  {"layout": "explain", "kicker": "Step 3", "title": "Add them up",
+   "visual": {"type": "big", "text": "340 + 68 = 408"},
+   "body": "So 34 × 12 = 408.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "12 is 10 + 2",
+   "visual": {"type": "big", "text": "12 = 10 + 2"},
+   "body": "Ten 34s plus two 34s\nmake twelve 34s.",
+   "hand": "split the hard number"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Times 10, plus double",
+   "visual": {"type": "cards", "items": ["23 × 12 = ?", "45 × 12 = ?"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["23 × 12", "none"], ["→", "sub"], ["276", "yellow"]], [["45 × 12", "none"], ["→", "sub"], ["540", "yellow"]]], "size": 120},
+   "body": "230 + 46 = 276.\n450 + 90 = 540."},
+  {"layout": "cta", "title": "Ten times, plus double",
+   "body": "Next: ×15 = ×10 + half of it.",
+   "hand": "How fast did you get 34 × 12?", "stickers": ["🧠", "⚡"]}
+ ]
+}

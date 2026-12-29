@@ -1,0 +1,103 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {
+    "setup": "D' R' D R",
+    "alg": "R' D' R D",
+    "expect": "solved"
+   },
+   {
+    "setup": "U D' R' D R D' R' D R D' R' D R D' R' D R U' D' R' D R D' R' D R",
+    "alg": "R' D' R D R' D' R D U R' D' R D R' D' R D R' D' R D R' D' R D U'",
+    "expect": "solved"
+   },
+   {
+    "setup": "R' D' R D R' D' R D R' D' R D",
+    "alg": "R' D' R D R' D' R D R' D' R D",
+    "expect": "solved"
+   }
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Beginner mistake",
+   "title": "Stop turning\nthe whole cube",
+   "visual": {
+    "type": "iso",
+    "alg": "R' D' R D R' D' R D U R' D' R D R' D' R D R' D' R D R' D' R D U'"
+   },
+   "pill": "Last step",
+   "sub": "Why the cube breaks right at the end",
+   "sticker": "😱"
+  },
+  {
+   "layout": "explain",
+   "kicker": "The mistake",
+   "title": "It looks broken. Wait.",
+   "visual": {
+    "type": "iso",
+    "setup": "U D' R' D R D' R' D R D' R' D R D' R' D R U' D' R' D R D' R' D R R' D' R D"
+   },
+   "body": "Last step: you repeat R' D' R D to twist a corner. The bottom gets messy. Turn the whole cube now and it stays messy.",
+   "hand": "messy mid-way is normal"
+  },
+  {
+   "layout": "steps",
+   "kicker": "Do this instead",
+   "title": "Only turn the top",
+   "items": [
+    {
+     "label": "1",
+     "text": "Hold the cube still. Yellow on top, same face in front."
+    },
+    {
+     "label": "2",
+     "text": "Repeat R' D' R D until the front-right corner shows yellow on top."
+    },
+    {
+     "label": "3",
+     "text": "Turn only the top (U) to bring the next twisted corner to the front right."
+    },
+    {
+     "label": "4",
+     "text": "All yellow up? Turn U until the sides match."
+    }
+   ],
+   "hand": "the bottom fixes itself"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Next corner: back right",
+   "visual": {
+    "type": "ll",
+    "setup": "U D' R' D R D' R' D R D' R' D R D' R' D R U' D' R' D R D' R' D R R' D' R D R' D' R D"
+   },
+   "body": "The front-right corner is done. The next twisted one is at the back right. What do you turn?",
+   "hand": "answer on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answer",
+   "title": "Just U",
+   "visual": {
+    "type": "alg",
+    "moves": "U"
+   },
+   "body": "U brings the back-right corner to the front right. The cube itself never moves.",
+   "hand": "top layer only"
+  },
+  {
+   "layout": "cta",
+   "title": "Keep it still",
+   "body": "Next: how to hold the cube\nfor smoother turns.",
+   "hand": "Did this ever wreck your solve?",
+   "stickers": [
+    "🧊",
+    "😅"
+   ]
+  }
+ ]
+}
