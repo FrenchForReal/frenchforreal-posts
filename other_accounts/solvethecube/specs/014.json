@@ -1,0 +1,39 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "cube": [
+   {"setup": "U R U' R'", "alg": "R U R' U'", "expect": "solved"},
+   {"setup": "U R U' R' U R U' R' U R U' R' U R U' R' U R U' R' U R U' R'",
+    "alg": "R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'", "expect": "solved"},
+   {"setup": "", "alg": "R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Noob vs Pro", "title": "You're holding\nthe cube wrong",
+   "visual": {"type": "iso", "alg": "R U R' U'"},
+   "pill": "Grip tip", "sub": "Fix your grip, turn faster", "sticker": "✋"},
+  {"layout": "steps", "kicker": "The pro grip", "title": "Hold it like this",
+   "items": [
+    {"label": "1", "text": "Thumbs on the front face."},
+    {"label": "2", "text": "Other fingers on the back face."},
+    {"label": "3", "text": "Index fingers rest on the top layer."},
+    {"label": "4", "text": "Hold it light, not tight. No palms."}
+   ],
+   "hand": "the cube stays still"},
+  {"layout": "explain", "kicker": "Why it works", "title": "Wrists and fingers",
+   "visual": {"type": "alg", "moves": "R U R' U'"},
+   "body": "R: turn your right wrist.\nU: flick the top with your right index.\nNo regrip between moves.",
+   "hand": "no more death grip"},
+  {"layout": "quiz", "kicker": "Try it now", "title": "6 times, no regrip",
+   "visual": {"type": "alg", "moves": "R U R' U'"},
+   "body": "Start solved. Do R U R' U' six times without letting go. What happens?",
+   "hand": "answer on the next slide"},
+  {"layout": "answer", "kicker": "Answer", "title": "It's solved again",
+   "visual": {"type": "iso", "setup": ""},
+   "body": "Six times R U R' U' brings the cube back to solved. Great grip practice.",
+   "hand": "try it faster each time"},
+  {"layout": "cta", "title": "Thumbs front, fingers back",
+   "body": "Next: God's number is 20.\nAny cube, 20 moves or fewer.",
+   "hand": "Palm grip or pro grip? Be honest.", "stickers": ["🧊", "⚡"]}
+ ]
+}

@@ -69,7 +69,7 @@
   "day": 12,
   "category": "Quiz",
   "topic": "Which step of the beginner method is this cube at?",
-  "status": "scheduled"
+  "status": "published"
  },
  {
   "day": 13,
@@ -81,7 +81,7 @@
   "day": 14,
   "category": "Tip",
   "topic": "How to hold the cube: thumbs on the front, fingers behind",
-  "status": "todo"
+  "status": "scheduled"
  },
  {
   "day": 15,

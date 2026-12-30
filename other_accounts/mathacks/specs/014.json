@@ -1,0 +1,41 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "24 * 15 == 360", "24 * 10 == 240", "240 / 2 == 120", "240 + 120 == 360",
+   "10 + 5 == 15", "10 / 2 == 5",
+   "18 * 15 == 270", "18 * 10 == 180", "180 / 2 == 90", "180 + 90 == 270",
+   "32 * 15 == 480", "32 * 10 == 320", "320 / 2 == 160", "320 + 160 == 480"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 14", "title": "Times 15\nin 3 seconds",
+   "visual": {"type": "tiles", "rows": [[["24", "none"], ["×", "sub"], ["15", "none"], ["=", "sub"], ["?", "yellow"]]], "size": 140},
+   "sub": "Times 10, then add half", "sticker": "⚡"},
+  {"layout": "explain", "kicker": "Step 1", "title": "Times 10",
+   "visual": {"type": "big", "text": "24 × 10 = 240"},
+   "body": "Just add a zero.",
+   "hand": "the easy part"},
+  {"layout": "explain", "kicker": "Step 2", "title": "Take half",
+   "visual": {"type": "big", "text": "240 ÷ 2 = 120"},
+   "body": "Half of 240 is 120.",
+   "hand": "half of step 1"},
+  {"layout": "explain", "kicker": "Step 3", "title": "Add them up",
+   "visual": {"type": "big", "text": "240 + 120 = 360"},
+   "body": "So 24 × 15 = 360.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "15 is 10 + 5",
+   "visual": {"type": "big", "text": "15 = 10 + 5"},
+   "body": "And 5 is half of 10.\nSo ×5 is half of ×10.",
+   "hand": "ten plus half of ten"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Times 10, plus half",
+   "visual": {"type": "cards", "items": ["18 × 15 = ?", "32 × 15 = ?"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["18 × 15", "none"], ["→", "sub"], ["270", "yellow"]], [["32 × 15", "none"], ["→", "sub"], ["480", "yellow"]]], "size": 120},
+   "body": "180 + 90 = 270.\n320 + 160 = 480."},
+  {"layout": "cta", "title": "Ten times, plus half",
+   "body": "Next: divisible by 3?\nJust add the digits.",
+   "hand": "How fast did you get 24 × 15?", "stickers": ["🧠", "⚡"]}
+ ]
+}
