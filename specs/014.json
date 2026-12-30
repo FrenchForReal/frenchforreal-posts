@@ -1,0 +1,69 @@
+{
+ "handle": "frenchforreal.daily",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "REAL FRENCH #14",
+   "emoji": "🧾",
+   "title": "In France, the bill never comes on its own",
+   "sub": "Waiters won't rush you out. You have to ask. Here's how.",
+   "sticker": "just ask!"
+  },
+  {
+   "type": "textbook",
+   "kicker": "OLD MOVIE FRENCH",
+   "big": "Garçon !",
+   "meaning": "= waiter! (to call them over)",
+   "stamp": "AVOID",
+   "body": [
+    "Calling “Garçon !” or snapping your fingers feels rude today.",
+    "Just catch the waiter's eye and smile."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WHAT FRENCH PEOPLE SAY",
+   "big": "L'addition",
+   "phon": "“la-dee-syon”, s'il vous plaît",
+   "emoji": "✅",
+   "body": [
+    "“The bill, please”: polite, normal, all ages.",
+    "Until you ask, the table is yours. Taking your time is normal."
+   ]
+  },
+  {
+   "type": "example",
+   "kicker": "IN REAL LIFE",
+   "title": "At the end of the meal",
+   "lines": [
+    [
+     "On peut avoir l'addition, s'il vous plaît ?",
+     "Can we have the bill, please?"
+    ],
+    [
+     "Je peux payer par carte ?",
+     "Can I pay by card?"
+    ]
+   ],
+   "note": "Catch their eye first, then ask."
+  },
+  {
+   "type": "bonus",
+   "kicker": "BONUS",
+   "big": "Pourboire",
+   "phon": "“poor-bwar” = tip",
+   "sms": "on laisse un pourboire",
+   "sms_emoji": "💶",
+   "body": [
+    "Service is already included in the price in France.",
+    "A tip is a nice bonus if you liked it, not an obligation."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Now you can actually leave.",
+   "question": "Reply like a local: ask for the bill in French",
+   "q_emoji": "👇"
+  }
+ ]
+}
