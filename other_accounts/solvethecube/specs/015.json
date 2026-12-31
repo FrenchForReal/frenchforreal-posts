@@ -1,0 +1,35 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "math": ["20 + 1 == 21", "26 > 20"],
+  "cube": [
+   {"setup": "F2 U2 B2 L' R F' R2 D U R' B2 L' U2 R' B2 R' B' F' R2 U'",
+    "alg": "U R2 F B R B2 R U2 L B2 R U' D' R2 F R' L B2 U2 F2", "expect": "solved"},
+   {"setup": "R2", "alg": "R2", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Cube fact", "title": "Any scramble.\n20 moves max.",
+   "visual": {"type": "iso", "setup": "U R2 F B R B2 R U2 L B2 R U' D' R2 F R' L B2 U2 F2"},
+   "pill": "God's number", "sub": "Even this one. The hardest of all.", "sticker": "🤯"},
+  {"layout": "explain", "kicker": "God's number", "title": "The magic number",
+   "visual": {"type": "big", "text": "20", "size": 200},
+   "body": "Pick any mixed cube. The shortest solution never needs more than 20 moves.",
+   "hand": "proven by computer in 2010"},
+  {"layout": "explain", "kicker": "The hardest position", "title": "Meet the superflip",
+   "visual": {"type": "iso", "setup": "U R2 F B R B2 R U2 L B2 R U' D' R2 F R' L B2 U2 F2"},
+   "body": "Every piece is in its spot. But all 12 edges are flipped. It needs the full 20 moves.",
+   "hand": "looks easy. it isn't."},
+  {"layout": "quiz", "kicker": "Quick quiz", "title": "How many moves is R2?",
+   "visual": {"type": "cards", "items": ["A) 1 move", "B) 2 moves"]},
+   "body": "In the count behind God's number, a half turn like R2 counts as...",
+   "hand": "answer on the next slide"},
+  {"layout": "answer", "kicker": "Answer", "title": "A) 1 move",
+   "visual": {"type": "alg", "moves": "R2"},
+   "body": "A half turn is one move. Count only quarter turns and God's number becomes 26.",
+   "hand": "same cube, different counting"},
+  {"layout": "cta", "title": "20 moves or fewer",
+   "body": "Next: the checkerboard pattern.\nOnly 3 slice moves.",
+   "hand": "Had you heard of the superflip?", "stickers": ["🧊", "🤯"]}
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "4 + 7 + 1 == 12", "12 == 3 * 4", "471 / 3 == 157", "471 % 3 == 0",
+   "10 == 9 + 1", "9 % 3 == 0", "100 == 99 + 1", "99 % 3 == 0",
+   "2 + 1 + 5 + 4 == 12", "2154 % 3 == 0", "7 + 3 + 2 + 2 == 14", "7322 % 3 != 0", "14 % 3 != 0"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack · 15", "title": "Divisible by 3?\nIn 2 seconds",
+   "visual": {"type": "tiles", "rows": [[["471", "none"], ["÷", "sub"], ["3", "none"], ["?", "yellow"]]], "size": 140},
+   "sub": "No division needed", "sticker": "⚡"},
+  {"layout": "explain", "kicker": "Step 1", "title": "Add the digits",
+   "visual": {"type": "big", "text": "4 + 7 + 1 = 12"},
+   "body": "Forget the big number. Just add its digits.",
+   "hand": "small numbers only"},
+  {"layout": "explain", "kicker": "Step 2", "title": "Check the sum",
+   "visual": {"type": "big", "text": "12 = 3 × 4"},
+   "body": "12 is in the 3 times table.",
+   "hand": "that's the test"},
+  {"layout": "explain", "kicker": "Step 3", "title": "So yes!",
+   "visual": {"type": "big", "text": "471 ÷ 3 = 157"},
+   "body": "Sum divisible by 3? Then the number is too.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "The secret",
+   "visual": {"type": "big", "text": "10 = 9 + 1"},
+   "body": "And 100 = 99 + 1. The 9s and 99s are multiples of 3. Only the digits are left.",
+   "hand": "no magic, just place value"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Divisible by 3?",
+   "visual": {"type": "cards", "items": ["2154", "7322"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["2154", "none"], ["→", "sub"], ["Yes", "yellow"]], [["7322", "none"], ["→", "sub"], ["No", "coral"]]], "size": 120},
+   "body": "2 + 1 + 5 + 4 = 12. Yes.\n7 + 3 + 2 + 2 = 14. No."},
+  {"layout": "cta", "title": "Just add the digits",
+   "body": "Next: divisible by 9?\nSame trick, one small change.",
+   "hand": "Test your phone number. Divisible by 3?", "stickers": ["🧠", "⚡"]}
+ ]
+}
