@@ -1,0 +1,36 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "math": ["6 - 3 == 3"],
+  "cube": [
+   {"setup": "M2 E2 S2", "alg": "M2 E2 S2", "expect": "solved"},
+   {"setup": "B2 F2 D2 U2 L2 R2", "alg": "R2 L2 U2 D2 F2 B2", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Cube pattern", "title": "3 moves.\nInstant pattern.",
+   "visual": {"type": "iso", "setup": "M2 E2 S2"},
+   "pill": "Checkerboard", "sub": "The easiest pattern you can show off", "sticker": "😎"},
+  {"layout": "explain", "kicker": "The pro way", "title": "Only 3 moves",
+   "visual": {"type": "alg", "moves": "M2 E2 S2"},
+   "body": "Turn each middle layer by a half turn. Start from a solved cube.",
+   "hand": "M, E, S = the middle slices"},
+  {"layout": "steps", "kicker": "Which slice is which?", "title": "The 3 middle layers",
+   "items": [
+    {"label": "M", "text": "The slice between L and R. Turns like L."},
+    {"label": "E", "text": "The slice between U and D. Turns like D."},
+    {"label": "S", "text": "The slice between F and B. Turns like F."}
+   ],
+   "hand": "half turns: direction doesn't matter"},
+  {"layout": "explain", "kicker": "The noob way", "title": "6 moves, same pattern",
+   "visual": {"type": "alg", "moves": "R2 L2 U2 D2 F2 B2"},
+   "body": "Outer layers work too. It just takes twice as many moves.",
+   "hand": "3 moves saved"},
+  {"layout": "quiz", "kicker": "Quick quiz", "title": "How do you undo it?",
+   "visual": {"type": "cards", "items": ["A) Solve it again", "B) Do M2 E2 S2 again"]},
+   "hand": "answer: B! Same 3 moves = solved"},
+  {"layout": "cta", "title": "Try it right now",
+   "body": "Next: R U R' U'.\nThe 4 moves cubers use everywhere.",
+   "hand": "Did your cube end up as a checkerboard?", "stickers": ["🧊", "😎"]}
+ ]
+}

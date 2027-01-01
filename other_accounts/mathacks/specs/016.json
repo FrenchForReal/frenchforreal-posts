@@ -1,0 +1,158 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "7 + 3 + 8 == 18",
+   "18 == 9 * 2",
+   "738 / 9 == 82",
+   "738 % 9 == 0",
+   "5 + 8 + 4 + 1 == 18",
+   "5841 % 9 == 0",
+   "5841 / 9 == 649",
+   "3 + 7 + 2 + 5 == 17",
+   "3725 % 9 != 0",
+   "17 % 9 != 0",
+   "1 + 8 == 9"
+  ]
+ },
+ "slides": [
+  {
+   "layout": "cover",
+   "kicker": "Math hack",
+   "title": "Divisible by 9?\nIn 2 seconds",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "738",
+       "none"
+      ],
+      [
+       "÷",
+       "sub"
+      ],
+      [
+       "9",
+       "none"
+      ],
+      [
+       "?",
+       "yellow"
+      ]
+     ]
+    ],
+    "size": 140
+   },
+   "sub": "No long division",
+   "sticker": "⚡"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Step 1",
+   "title": "Add the digits",
+   "visual": {
+    "type": "big",
+    "text": "7 + 3 + 8 = 18"
+   },
+   "body": "Ignore the big number. Just add its digits.",
+   "hand": "small numbers only"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Step 2",
+   "title": "Check the sum",
+   "visual": {
+    "type": "big",
+    "text": "18 = 9 × 2"
+   },
+   "body": "18 is in the 9 times table.",
+   "hand": "that's the whole test"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Step 3",
+   "title": "So yes!",
+   "visual": {
+    "type": "big",
+    "text": "738 ÷ 9 = 82"
+   },
+   "body": "Sum divisible by 9? Then the number is too.",
+   "hand": "the cover, solved"
+  },
+  {
+   "layout": "explain",
+   "kicker": "Sum still too big?",
+   "title": "Add again",
+   "visual": {
+    "type": "big",
+    "text": "18 → 1 + 8 = 9"
+   },
+   "body": "Keep adding digits until one digit is left. If it's 9, the number divides by 9.",
+   "hand": "ends on 9 = yes"
+  },
+  {
+   "layout": "quiz",
+   "kicker": "Your turn",
+   "title": "Divisible by 9?",
+   "visual": {
+    "type": "cards",
+    "items": [
+     "5841",
+     "3725"
+    ]
+   },
+   "hand": "answers on the next slide"
+  },
+  {
+   "layout": "answer",
+   "kicker": "Answers",
+   "title": "Did you get them?",
+   "visual": {
+    "type": "tiles",
+    "rows": [
+     [
+      [
+       "5841",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "Yes",
+       "yellow"
+      ]
+     ],
+     [
+      [
+       "3725",
+       "none"
+      ],
+      [
+       "→",
+       "sub"
+      ],
+      [
+       "No",
+       "coral"
+      ]
+     ]
+    ],
+    "size": 120
+   },
+   "body": "5 + 8 + 4 + 1 = 18. Yes.\n3 + 7 + 2 + 5 = 17. No."
+  },
+  {
+   "layout": "cta",
+   "title": "Just add the digits",
+   "body": "Next: divisible by 4?\nOnly look at the last two digits.",
+   "hand": "Is your birth year divisible by 9?",
+   "stickers": [
+    "🧠",
+    "⚡"
+   ]
+  }
+ ]
+}
