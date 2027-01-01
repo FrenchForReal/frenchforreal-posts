@@ -81,7 +81,7 @@
   "day": 14,
   "category": "Multiplication",
   "topic": "x15 = x10 + half of it",
-  "status": "scheduled"
+  "status": "published"
  },
  {
   "day": 15,
@@ -93,7 +93,7 @@
   "day": 16,
   "category": "Divisibility",
   "topic": "Divisible by 9? Add the digits",
-  "status": "todo"
+  "status": "scheduled"
  },
  {
   "day": 17,
