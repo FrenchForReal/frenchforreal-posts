@@ -1,0 +1,63 @@
+{
+ "handle": "frenchforreal.daily",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "REAL FRENCH #17",
+   "emoji": "🙌",
+   "title": "4 ways French people say “totally!”",
+   "sub": "“Oui” works. But with friends, you'll hear these instead. Save this one.",
+   "sticker": "say yes like a local"
+  },
+  {
+   "type": "real",
+   "kicker": "WAY #1 · GRAVE",
+   "big": "Grave !",
+   "phon": "sounds like “grahv”",
+   "emoji": "🔥",
+   "body": [
+    "“— T'as faim ? — Grave !” = Hungry? Totally!",
+    "Casual, mostly under 40. Here it doesn't mean “serious”."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WAY #2 · CARRÉMENT",
+   "big": "Carrément",
+   "phon": "“kah-ray-mahn”",
+   "emoji": "👍",
+   "body": [
+    "“— On se fait un ciné ? — Carrément !” = Movie? Definitely!",
+    "Relaxed but fine at any age, even with colleagues."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WAY #3 · TELLEMENT",
+   "big": "Tellement",
+   "phon": "“tel-mahn”",
+   "emoji": "😍",
+   "body": [
+    "“— C'était bon ? — Tellement !” = Was it good? SO good!",
+    "All ages. Pure enthusiasm, said with a big smile."
+   ]
+  },
+  {
+   "type": "real",
+   "kicker": "WAY #4 · DE OUF",
+   "big": "De ouf !",
+   "phon": "“duh oof”",
+   "emoji": "🤯",
+   "body": [
+    "“— Le concert ? — De ouf !” = The gig? Insane!",
+    "Young slang: “fou” (crazy) in verlan. Keep it for friends."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Now you can say yes like a local.",
+   "question": "Reply in French: pizza tonight?",
+   "q_emoji": "🍕"
+  }
+ ]
+}
