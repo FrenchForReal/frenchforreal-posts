@@ -87,7 +87,7 @@
   "day": 15,
   "category": "Fact",
   "topic": "God's number is 20: every position can be solved in 20 moves or fewer",
-  "status": "scheduled"
+  "status": "published"
  },
  {
   "day": 16,
@@ -99,7 +99,7 @@
   "day": 17,
   "category": "Algorithm",
   "topic": "The 'sexy move' R U R' U' and why it is everywhere",
-  "status": "todo"
+  "status": "scheduled"
  },
  {
   "day": 18,
