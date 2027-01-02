@@ -1,0 +1,50 @@
+{
+ "account": "mathacks",
+ "checks": {
+  "math": [
+   "7316 % 100 == 16",
+   "16 == 4 * 4",
+   "7316 / 4 == 1829",
+   "7316 % 4 == 0",
+   "100 == 4 * 25",
+   "7300 % 4 == 0",
+   "5538 % 100 == 38",
+   "38 % 4 != 0",
+   "5538 % 4 != 0",
+   "9724 % 100 == 24",
+   "24 == 4 * 6",
+   "9724 % 4 == 0",
+   "9724 / 4 == 2431"
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Math hack", "title": "Divisible by 4?\nIn 2 seconds",
+   "visual": {"type": "tiles", "rows": [[["7316","none"],["÷","sub"],["4","none"],["?","yellow"]]], "size": 140},
+   "sub": "Only 2 digits matter", "sticker": "⚡"},
+  {"layout": "explain", "kicker": "Step 1", "title": "Look at the end",
+   "visual": {"type": "tiles", "rows": [[["73","none"],["16","yellow"]]], "size": 150},
+   "body": "Forget the rest. Keep only the last two digits.",
+   "hand": "7316 ends in 16"},
+  {"layout": "explain", "kicker": "Step 2", "title": "Check those two",
+   "visual": {"type": "big", "text": "16 = 4 × 4"},
+   "body": "16 is in the 4 times table.",
+   "hand": "that's the whole test"},
+  {"layout": "explain", "kicker": "Step 3", "title": "So yes!",
+   "visual": {"type": "big", "text": "7316 ÷ 4 = 1829"},
+   "body": "Last two digits divisible by 4? Then the whole number is too.",
+   "hand": "the cover, solved"},
+  {"layout": "explain", "kicker": "Why it works", "title": "100 is a multiple of 4",
+   "visual": {"type": "big", "text": "100 = 4 × 25"},
+   "body": "So 7300 always divides by 4. Only the 16 is left to check.",
+   "hand": "hundreds never matter"},
+  {"layout": "quiz", "kicker": "Your turn", "title": "Divisible by 4?",
+   "visual": {"type": "cards", "items": ["5538", "9724"]},
+   "hand": "answers on the next slide"},
+  {"layout": "answer", "kicker": "Answers", "title": "Did you get them?",
+   "visual": {"type": "tiles", "rows": [[["5538","none"],["→","sub"],["No","coral"]],[["9724","none"],["→","sub"],["Yes","yellow"]]], "size": 120},
+   "body": "38 is not in the 4 times table. No.\n24 = 4 × 6. Yes."},
+  {"layout": "cta", "title": "Just check the end",
+   "body": "Next: divisible by 11?\nAlternate plus and minus.",
+   "hand": "Is this year divisible by 4?", "stickers": ["🧠", "⚡"]}
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "account": "solvethecube",
+ "checks": {
+  "math": ["2 + 4 == 6"],
+  "cube": [
+   {"setup": "U R U' R'", "alg": "R U R' U'", "expect": "solved"},
+   {"setup": "R U R' U' R U R' U'", "alg": "R U R' U' R U R' U' R U R' U' R U R' U'", "expect": "solved"},
+   {"setup": "F U R U' R' F'", "alg": "F R U R' U' F'", "expect": "solved"},
+   {"setup": "R U R' U' R' F R2 U' R' U' R U R' F'", "alg": "R U R' U' R' F R2 U' R' U' R U R' F'", "expect": "solved"},
+   {"setup": "R U R' U'", "alg": "U R U' R'", "expect": "solved"}
+  ]
+ },
+ "slides": [
+  {"layout": "cover", "kicker": "Cube secret", "title": "Do these 4 moves\n6 times.",
+   "visual": {"type": "iso", "setup": "R U R' U'"},
+   "pill": "R U R' U'", "sub": "Your cube comes back solved", "sticker": "🤯"},
+  {"layout": "explain", "kicker": "Meet the sexy move", "title": "R U R' U'",
+   "visual": {"type": "alg", "moves": "R U R' U'"},
+   "body": "Right side up. Top left. Right side down. Top back.",
+   "hand": "yes, cubers really call it that"},
+  {"layout": "explain", "kicker": "The magic", "title": "6 times = solved",
+   "visual": {"type": "iso", "setup": "R U R' U' R U R' U'"},
+   "body": "Start from a solved cube. It gets messy, then after the 6th time it is solved again.",
+   "hand": "this is after 2 times"},
+  {"layout": "steps", "kicker": "Why it's everywhere", "title": "You'll use it all the time",
+   "items": [
+    {"label": "1", "text": "Beginner method: it puts the white corners in place."},
+    {"label": "2", "text": "Yellow cross: F R U R' U' F'."},
+    {"label": "3", "text": "The famous T-perm starts with it."}
+   ],
+   "hand": "learn it once, use it forever"},
+  {"layout": "quiz", "kicker": "Quick quiz", "title": "How do you undo it?",
+   "visual": {"type": "cards", "items": ["A) U R U' R'", "B) R' U' R U"]},
+   "hand": "answer: A! Reverse order, opposite turns"},
+  {"layout": "cta", "title": "Grab your cube",
+   "body": "Next: R' F R F'.\nThe sledgehammer.",
+   "hand": "Did you count 6?", "stickers": ["🧊", "🔁"]}
+ ]
+}
